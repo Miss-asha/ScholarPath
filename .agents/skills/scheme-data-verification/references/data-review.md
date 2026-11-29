@@ -1,0 +1,2 @@
+# Candidate scheme review
+Record: scheme ID; title; authority; jurisdiction; applicable stages; year; rule version/status; dates; source URL + page/section + retrieval date; benefits with unit and period; documents; conflict rules; human reviewer and review status. Match actual repository schema. Separate unknown from not applicable. Verify primary source before approving. A candidate with missing authoritative facts may remain partial; do not promote invented values. Human reviewer signs off on the record and positive/negative/unknown cases.
