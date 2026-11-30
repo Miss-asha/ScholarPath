@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+﻿import { test, expect } from '@playwright/test'
 test('photographs load, wrap, pause and respond to keyboard',async({page},testInfo)=>{
   await page.emulateMedia({reducedMotion:'reduce'})
   await page.goto('/')
@@ -8,7 +8,7 @@ test('photographs load, wrap, pause and respond to keyboard',async({page},testIn
   await gallery.getByRole('button',{name:'Previous photograph'}).click()
   await expect(gallery.locator('img.shown')).toHaveAttribute('src',/student-life.webp/)
   await page.keyboard.press('ArrowRight')
-  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/campus.webp/)
+  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/campus.jpeg/)
   await page.screenshot({path:'docs/screenshots/release-'+testInfo.project.name+'.jpg',quality:80})
   for(const img of await gallery.locator('img').all()) {
     expect(await img.evaluate(async el=>{await (el as HTMLImageElement).decode();return (el as HTMLImageElement).naturalWidth})).toBeGreaterThan(600)
@@ -18,12 +18,12 @@ test('auto advances after five seconds and stops when paused',async({page})=>{
   await page.clock.install()
   await page.goto('/')
   const gallery=page.getByRole('region',{name:'Campus photographs'})
-  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/campus.webp/)
+  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/campus.jpeg/)
   await page.clock.runFor(5100)
-  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/library.webp/)
+  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/library.jpeg/)
   await gallery.getByRole('button',{name:'Pause slideshow'}).click()
   await page.clock.runFor(5500)
-  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/library.webp/)
+  await expect(gallery.locator('img.shown')).toHaveAttribute('src',/library.jpeg/)
 })
 
 test('all workspaces fit the release widths and load without application errors',async({page},info)=>{
@@ -40,3 +40,5 @@ test('all workspaces fit the release widths and load without application errors'
   }
   expect(errors).toEqual([])
 })
+
+

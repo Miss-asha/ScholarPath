@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+﻿import { useEffect, useRef, useState } from 'react'
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
 
 const slides = [
@@ -41,7 +41,7 @@ export default function HeroCarousel() {
     onTouchStart={e => {touchX.current = e.touches[0].clientX}}
     onTouchEnd={e => {const delta = e.changedTouches[0].clientX - (touchX.current ?? e.changedTouches[0].clientX); if(Math.abs(delta)>45) move(delta<0?1:-1); touchX.current=null}}
     onKeyDown={e => {if (e.key==='ArrowLeft'||e.key==='ArrowRight') {e.preventDefault(); move(e.key==='ArrowLeft'?-1:1)}}}>
-    {slides.map(([id, caption, position], i) => <img key={id} src={'/images/hero/'+id+'.webp'} alt={i===index?caption:''}
+    {slides.map(([id, caption, position], i) => <img key={id} src={'/images/hero/'+id+(id==='student-life'?'.webp':'.jpeg')} alt={i===index?caption:''}
       aria-hidden={i!==index} className={i===index?'shown':''} fetchPriority={i===0?'high':'low'} loading={i<2?'eager':'lazy'}
       style={{objectPosition:position}} onError={e=>{if(!e.currentTarget.src.endsWith('/campus.jpg')) e.currentTarget.src='/campus.jpg'}}/>)}
     <div className="gallery-tools"><button aria-label="Previous photograph" onClick={()=>move(-1)}><ChevronLeft/></button>
@@ -51,3 +51,4 @@ export default function HeroCarousel() {
     {running && <span key={index} className="gallery-progress"/>}
   </section>
 }
+
