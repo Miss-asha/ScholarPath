@@ -1,5 +1,5 @@
 # AGENTS.md — ScholarPath
-Scholarship eligibility checker: React/TS UI + shared `src/engine` + optional AWS Lambda. Planning phase, nothing built yet; see `architecture.md`, `PROJECT_SPEC.md`.
+Scholarship eligibility checker: React/TS UI + shared `src/engine` + optional AWS Lambda. Local prototype implemented; see `architecture.md`, `PROJECT_SPEC.md`.
 ## Commands
 `npm run check` (validate:data → typecheck → test → build) must pass before you stop; also `dev`, `build:pack`, `build:api`.
 ## Rules
@@ -9,5 +9,5 @@ Scholarship eligibility checker: React/TS UI + shared `src/engine` + optional AW
 - No PII, Aadhaar, auth, uploads, or request-body logging; never commit secrets (`.env*`).
 ## Workflow
 - Ownership: Codex → `src/ backend/ tests/ scripts/`; Kiro → `infra/ .github/ .kiro/ DEPLOYMENT.md`; Claude reviews only.
-- One agent at a time, one milestone per session; commit to `work`, merge to `main` only when `check` is green.
+- Coordinate file ownership. The lead selected feature/core-platform for this release. Request approval before commits, pushes, merges or provisioning.
 - Stack: TypeScript, Vite, Tailwind v4, Zod, Vitest + fast-check, AWS SAM (Lambda nodejs22.x, HTTP API); no database or auth in the prototype.

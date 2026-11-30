@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://scholarships.gov.in/All-Scholarships.action",
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "retrievedOn": "2026-11-30",
+    "byteLength": 205116,
+    "sha256": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "skippedReason": null,
+    "error": null
+  },
+  {
+    "url": "https://scholarships.gov.in/Students",
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "retrievedOn": "2026-11-30",
+    "byteLength": 107588,
+    "sha256": "82d134c937411e0a2ed302c2d6978b6de1a1c35b2092e53877836689c0641e72",
+    "skippedReason": null,
+    "error": null
+  }
+]

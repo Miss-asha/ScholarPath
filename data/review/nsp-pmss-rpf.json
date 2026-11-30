@@ -1,0 +1,275 @@
+{
+  "_review_instructions": "Research draft. Verify applicability, effective dates, rate selection, deadlines and independent cases before constructing a production record.",
+  "id": "nsp-pmss-rpf",
+  "name": "Prime Minister's Scholarship Scheme for Ministry of Railways (RPF/RPSF)",
+  "department": "Ministry of Railways",
+  "jurisdiction": "Central",
+  "fixture": false,
+  "stage_tags": [
+    "Undergraduate",
+    "Postgraduate"
+  ],
+  "academic_year": "2026-27",
+  "verified_on": null,
+  "verified_by": null,
+  "reviewed_by": null,
+  "source": {
+    "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+    "locator": "Prime Minister's Scholarship Scheme for Ministry of Railways, Eligibility and Amount",
+    "retrieved_on": "2026-11-30"
+  },
+  "source_urls": {
+    "guideline": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+    "apply": "https://scholarships.gov.in/"
+  },
+  "deadline": {
+    "status": "unknown",
+    "as_of": "2026-11-30",
+    "source": null
+  },
+  "rule_versions": [
+    {
+      "id": "guidelines-current",
+      "status": "in_force",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+        "locator": "PMSS Ministry of Railways guidelines, Eligibility Criteria",
+        "retrieved_on": "2026-11-30"
+      },
+      "predicates": [
+        {
+          "id": "stage",
+          "attr": "stage",
+          "op": "in",
+          "value": [
+            "Undergraduate",
+            "Postgraduate"
+          ],
+          "label": "Academic stage",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+            "locator": "Eligibility: first year of a recognised professional degree programme or MBA/MCA at postgraduate level",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "fresh",
+          "attr": "application_kind",
+          "op": "==",
+          "value": "Fresh",
+          "label": "Initial sanction",
+          "source": {
+            "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+            "locator": "§9",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "meq",
+          "attr": "entry_marks",
+          "op": ">=",
+          "value": 60,
+          "label": "Prescribed qualifying examination marks",
+          "source": {
+            "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+            "locator": "§9 and Annexure I",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "renewal",
+          "attr": "application_kind",
+          "op": "==",
+          "value": "Renewal",
+          "label": "Renewal review",
+          "source": {
+            "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+            "locator": "§10.2",
+            "retrieved_on": "2026-11-30"
+          }
+        }
+      ],
+      "requires_external": [
+        {
+          "label": "Check below-gazetted rank and ward/widow category against sections 1 and 8, including priority for service-related death, other death in service, retired and serving personnel.",
+          "source": {
+            "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+            "locator": "Pages 2–3, §§1, 8",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "Not more than two wards from the same family may hold this scholarship simultaneously. The two-ward family limit cannot be verified from the student's own profile.",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+            "locator": "Eligibility: two-wards-per-family restriction",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "The student must be enrolled in an AISHE-registered institution in India offering one of the recognised professional degree courses: BE/B.Tech, BDS, MBBS, B.Ed, BCA, B.Pharma, B.Sc (Agriculture/Nursing/Horticulture), LLB, MBA, MCA, or other courses notified by the Ministry of Railways. Overseas institutions and distance/correspondence education are excluded.",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+            "locator": "Eligibility: recognised professional course list, AISHE condition, exclusion of overseas and distance education",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "The scholarship is merit-based with an annual selection quota of 150 awards. Meeting the eligibility criteria does not guarantee award; selection is subject to the published merit order and quota. The student's eligibility for PMSS-RPF and eventual selection/approval are distinct steps.",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+            "locator": "Selection: annual quota of 150 scholarships",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "Apply the Annexure I course row and check for later amendments. BE/BTech 4 years, lateral entry 3, MBBS and BDS 5, MBA 2, MCA 3.",
+          "source": {
+            "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+            "locator": "Annexure I, course and duration columns",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "For fresh selection verify at least 60% or equivalent in the prescribed entry qualification. Check Class XII for MBBS, Diploma for lateral engineering entry, graduation for MBA, MCA or B.Ed. Generic marks cannot decide this.",
+          "source": {
+            "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+            "locator": "Page 4, section 9 and Annexure I",
+            "retrieved_on": "2026-11-30"
+          }
+        }
+      ],
+      "logic": {
+        "all": [
+          "stage",
+          {
+            "any": [
+              {
+                "all": [
+                  "fresh",
+                  "meq"
+                ]
+              },
+              "renewal"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "component": "Monthly scholarship — female students",
+      "cost_line": "maintenance",
+      "amount": 3000,
+      "cap": null,
+      "period": "monthly",
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+        "locator": "Amount of Scholarship: Rs. 3,000/- per month for girl students",
+        "retrieved_on": "2026-11-30"
+      },
+      "alternative_group": "applicable-rate"
+    },
+    {
+      "component": "Monthly scholarship — male students",
+      "cost_line": "maintenance",
+      "amount": 2500,
+      "cap": null,
+      "period": "monthly",
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+        "locator": "Amount of Scholarship: Rs. 2,500/- per month for boy students",
+        "retrieved_on": "2026-11-30"
+      },
+      "alternative_group": "applicable-rate"
+    }
+  ],
+  "_benefit_note": "These two rates are ALTERNATIVES (one per student based on gender), not cumulative. The number of payable months per year is NOT recorded in this record because no accessible official source confirms whether payment is for 10, 12 or another number of months. The funding engine treats monthly benefits without a confirmed duration as amount-unknown for annual calculations. The human verifier must check the guidelines PDF for explicit month count before adding a 'duration' field.",
+  "documents": [
+    {
+      "name": "Service certificate for category IV",
+      "source": {
+        "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+        "locator": "Pages 4–5, §10.1",
+        "retrieved_on": "2026-11-30"
+      }
+    },
+    {
+      "name": "Pension or discharge documentation for categories I–III",
+      "source": {
+        "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+        "locator": "Pages 4–5, §10.1",
+        "retrieved_on": "2026-11-30"
+      }
+    },
+    {
+      "name": "Attested qualifying examination marksheet for fresh application",
+      "source": {
+        "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+        "locator": "Pages 4–5, §10.1",
+        "retrieved_on": "2026-11-30"
+      }
+    },
+    {
+      "name": "Previous-year academic result for renewal",
+      "source": {
+        "url": "https://rpf.indianrailways.gov.in/RPF/PDF/Guidelines.pdf",
+        "locator": "Pages 4–5, §10.1",
+        "retrieved_on": "2026-11-30"
+      }
+    }
+  ],
+  "conflicts": [],
+  "test_cases": [
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "entry_marks": 72,
+        "application_kind": "Fresh"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "conditional",
+      "why": "Stage is Undergraduate and marks of 72% exceed the 60% minimum; RPF ward status, rank, course type, institution, two-ward family limit and quota cannot be verified from the student profile alone."
+    },
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "entry_marks": 60,
+        "application_kind": "Fresh"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "conditional",
+      "why": "Marks of exactly 60% meet the inclusive minimum. All other conditions remain externally unverifiable."
+    },
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "entry_marks": 59,
+        "application_kind": "Fresh"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "ineligible",
+      "why": "Marks of 59% are below the 60% inclusive minimum qualifying threshold."
+    },
+    {
+      "profile": {},
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "insufficient_information",
+      "why": "Stage and marks are both unknown; neither the stage predicate nor the marks predicate can be evaluated."
+    }
+  ],
+  "_compatibility": {
+    "application": "NSP AY 2026–27 permits one merit application and multiple eligible welfare applications.",
+    "award": "Unknown pending scheme-specific confirmation.",
+    "disbursement": "Cross-scheme aggregation unavailable.",
+    "url": "https://scholarships.gov.in/Students"
+  },
+  "_review_amendments": "Compare the 2024–25 onwards Railway guidelines to the older NSP 2022–23 PDF, particularly course table, beneficiary priority, current-year admission, renewal and documentary requirements."
+}

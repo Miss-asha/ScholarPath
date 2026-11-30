@@ -1,0 +1,70 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: ScholarPath public, stateless scholarship evaluation API
+Parameters:
+  AllowedOrigin:
+    Type: String
+    Description: Exact HTTPS origin of the approved frontend, without a trailing slash
+    AllowedPattern: '^https://[a-zA-Z0-9-]+(\.[a-zA-Z0-9-]+)+(:[0-9]+)?$'
+Resources:
+  ScholarshipApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: '$default'
+      DefinitionBody:
+        openapi: '3.0.1'
+        info: { title: ScholarPath, version: '1.0' }
+        paths: {}
+      CorsConfiguration:
+        AllowOrigins: [!Ref AllowedOrigin]
+        AllowHeaders: [Content-Type]
+        AllowMethods: [GET, POST, OPTIONS]
+        MaxAge: 600
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 10
+  ApplicationLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub '/scholarpath/${AWS::StackName}/evaluation'
+      RetentionInDays: 7
+  EvaluationRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: WriteEvaluationLogs
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !GetAtt ApplicationLogs.Arn
+  EvaluationFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../backend/dist/
+      Handler: handler.handler
+      Runtime: nodejs22.x
+      Architectures: [arm64]
+      MemorySize: 256
+      Timeout: 10
+      Role: !GetAtt EvaluationRole.Arn
+      LoggingConfig:
+        LogGroup: !Ref ApplicationLogs
+      Events:
+        Health:
+          Type: HttpApi
+          Properties: { ApiId: !Ref ScholarshipApi, Path: /health, Method: GET, PayloadFormatVersion: '2.0' }
+        Evaluate:
+          Type: HttpApi
+          Properties: { ApiId: !Ref ScholarshipApi, Path: /evaluate, Method: POST, PayloadFormatVersion: '2.0' }
+Outputs:
+  ApiUrl:
+    Description: Public API base URL for VITE_API_URL
+    Value: !Sub 'https://${ScholarshipApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}'

@@ -1,0 +1,844 @@
+[
+  {
+    "id": "nsp-51901e61c84f59c76241f563",
+    "catalog_id": "central-pmss-police",
+    "name": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)",
+    "department": "Ministry of Home Affairs",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
+    "source_locator": "Ministry of Home Affairs / Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of Home Affairs / Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-86a64a7e2f9fc093a744dbbd",
+    "name": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme)",
+    "department": "Ministry of Home Affairs",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
+    "source_locator": "Ministry of Home Affairs / Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of Home Affairs / Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-e7300fa3091cfa065ed44bf6",
+    "name": "AICTE - Swanath Scholarship Scheme ( Technical Degree) (Welfare Based Scheme)",
+    "department": "All India Council For Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf",
+    "source_locator": "All India Council For Technical Education / AICTE - Swanath Scholarship Scheme ( Technical Degree) (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "All India Council For Technical Education / AICTE - Swanath Scholarship Scheme ( Technical Degree) (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-d821898035e43be5d8819d78",
+    "catalog_id": "central-pmusp-jkl",
+    "name": "PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)",
+    "department": "All India Council For Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf",
+    "source_locator": "All India Council For Technical Education / PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "All India Council For Technical Education / PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-d76d6b67e0f7547b7c0536e7",
+    "catalog_id": "aicte-pragati-degree",
+    "name": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Degree) (Merit Based Scheme)",
+    "department": "All India Council For Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+    "source_locator": "All India Council For Technical Education / AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Degree) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "All India Council For Technical Education / AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Degree) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-ed7707dcea50cf41eb5b5ae5",
+    "catalog_id": "aicte-pragati-diploma",
+    "name": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
+    "department": "All India Council For Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Diploma"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+    "source_locator": "All India Council For Technical Education / AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "All India Council For Technical Education / AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-db1dbf00d2a438e324298212",
+    "catalog_id": "aicte-saksham-diploma",
+    "name": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
+    "department": "All India Council For Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Diploma"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+    "source_locator": "All India Council For Technical Education / AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "All India Council For Technical Education / AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-17adea048da6ab1248e4fc84",
+    "name": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme)",
+    "department": "All India Council For Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
+    "source_locator": "All India Council For Technical Education / AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "All India Council For Technical Education / AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-9d45d8631b8c9e249f7f9640",
+    "name": "AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
+    "department": "All India Council For Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Diploma"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3038_G.pdf",
+    "source_locator": "All India Council For Technical Education / AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "All India Council For Technical Education / AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-93ac4d78b2e2d20edc2293ff",
+    "name": "Ishan Uday Special Scholarship Scheme For NER (Merit Based Scheme)",
+    "department": "UGC",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_ISHAN%20UDAY_2324.pdf",
+    "source_locator": "UGC / Ishan Uday Special Scholarship Scheme For NER (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "UGC / Ishan Uday Special Scholarship Scheme For NER (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-a69c7a10333333eb3daf6ab8",
+    "catalog_id": "ugc-national-pg",
+    "name": "National Scholarship For Post Graduate Studies (Merit Based Scheme)",
+    "department": "UGC",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Postgraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_NATIONAL_SCHOLARSHIP_FOR_POSTGRADUATE_STUDIES_UGC_2324.pdf",
+    "source_locator": "UGC / National Scholarship For Post Graduate Studies (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "UGC / National Scholarship For Post Graduate Studies (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-0f230fdc458bb7a26fa29b47",
+    "name": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)",
+    "department": "Ministry of Labour & Employment",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf",
+    "source_locator": "Ministry of Labour & Employment / Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of Labour & Employment / Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-bf73acfbcdff5b28cbcfeea6",
+    "name": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme)",
+    "department": "Ministry of Labour & Employment",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf",
+    "source_locator": "Ministry of Labour & Employment / Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of Labour & Employment / Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-b9034b47cdf52cf21e17a720",
+    "name": "PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)",
+    "department": "Department of Social Justice & Empowerment(Backward Classes)",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/3061_G.pdf",
+    "source_locator": "Department of Social Justice & Empowerment(Backward Classes) / PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Social Justice & Empowerment(Backward Classes) / PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-fd67c451d8520f33fb38d4a9",
+    "name": "PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)",
+    "department": "Department of Social Justice & Empowerment(Backward Classes)",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/ApprovedmodifieddraftofTopClassCollege.pdf",
+    "source_locator": "Department of Social Justice & Empowerment(Backward Classes) / PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Social Justice & Empowerment(Backward Classes) / PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-aa1cf2edb286b3b3a9a205e3",
+    "name": "National Renewable Energy Fellowship Scheme (Merit Based Scheme)",
+    "department": "Ministry of New And Renewable Energy",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/null",
+    "source_locator": "Ministry of New And Renewable Energy / National Renewable Energy Fellowship Scheme (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of New And Renewable Energy / National Renewable Energy Fellowship Scheme (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-1762accf81ed86403170d4c6",
+    "name": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)",
+    "department": "Ministry of Statistics and Programme Implementation",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/STIPEND_STATICAL_GUIDLLINES.pdf",
+    "source_locator": "Ministry of Statistics and Programme Implementation / Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of Statistics and Programme Implementation / Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-4dde865d0ec07f855118867e",
+    "name": "Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)",
+    "department": "Department of Agriculture Research and Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
+    "source_locator": "Department of Agriculture Research and Education / Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Agriculture Research and Education / Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-0c8da178927b26158baca71f",
+    "name": "Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme)",
+    "department": "Department of Agriculture Research and Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Postgraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+    "source_locator": "Department of Agriculture Research and Education / Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Agriculture Research and Education / Icar Post Graduate Scholarship(Pgs) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-feda2b8d680627e0eaba6863",
+    "name": "Icar National Talent Scholarship(Nts-Pg) (Merit Based Scheme)",
+    "department": "Department of Agriculture Research and Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Postgraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf",
+    "source_locator": "Department of Agriculture Research and Education / Icar National Talent Scholarship(Nts-Pg) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Agriculture Research and Education / Icar National Talent Scholarship(Nts-Pg) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-43ee1d440429eeb9168bb5ef",
+    "name": "Icar Junior Research Fellowships(Jrf) And Senior Research Fellowships(Srf) (Merit Based Scheme)",
+    "department": "Department of Agriculture Research and Education",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/RevisedGuidelinesforICAR_JRF_SRFandPG_Scholarship_3105_3106.pdf",
+    "source_locator": "Department of Agriculture Research and Education / Icar Junior Research Fellowships(Jrf) And Senior Research Fellowships(Srf) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Agriculture Research and Education / Icar Junior Research Fellowships(Jrf) And Senior Research Fellowships(Srf) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-86ca49b3a6019405f5b4f9e5",
+    "name": "Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)",
+    "department": "Department of Social Justice & Empowerment",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
+    "source_locator": "Department of Social Justice & Empowerment / Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Social Justice & Empowerment / Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-2b5b305c6e4592a24dc7b670",
+    "name": "Free Coaching For Scs OBCs And Beneficiaries Of PM Cares Children Scheme (Welfare Based Scheme)",
+    "department": "Department of Social Justice & Empowerment",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/guid_3108.pdf",
+    "source_locator": "Department of Social Justice & Empowerment / Free Coaching For Scs OBCs And Beneficiaries Of PM Cares Children Scheme (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Social Justice & Empowerment / Free Coaching For Scs OBCs And Beneficiaries Of PM Cares Children Scheme (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-82f1931890a1350cfbdffd21",
+    "name": "Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
+    "department": "Department of Empowerment of Persons with Disabilities",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+    "source_locator": "Department of Empowerment of Persons with Disabilities / Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Empowerment of Persons with Disabilities / Pre Matric Scholarship For Students With Disabilities (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-49f3b925f917962ac1c029dd",
+    "name": "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
+    "department": "Department of Empowerment of Persons with Disabilities",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+    "source_locator": "Department of Empowerment of Persons with Disabilities / Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Empowerment of Persons with Disabilities / Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-2999cbe12359fd2d3b642628",
+    "name": "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
+    "department": "Department of Empowerment of Persons with Disabilities",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+    "source_locator": "Department of Empowerment of Persons with Disabilities / Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Empowerment of Persons with Disabilities / Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-41612ea647f2477b08b12d82",
+    "catalog_id": "central-nmmss",
+    "name": "National Means Cum Merit Scholarship (Merit Based Scheme)",
+    "department": "Department of School Education & Literacy",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Class 9–10",
+      "SSC",
+      "Class 11–12",
+      "HSC"
+    ],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/NMMSSGuidelines.pdf",
+    "source_locator": "Department of School Education & Literacy / National Means Cum Merit Scholarship (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of School Education & Literacy / National Means Cum Merit Scholarship (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-0a2da10f4b1bd6aebb9ba140",
+    "catalog_id": "central-csss",
+    "name": "PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)",
+    "department": "Department of Higher Education",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+    "source_locator": "Department of Higher Education / PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Department of Higher Education / PM-USP – Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-d9789bb7ac2b81e885ad0f05",
+    "name": "National Fellowship And Scholarship For Higher Education Of ST Students - Scholarship (Formally Top Class Education For Schedule Tribe Students) (Merit Based Scheme)",
+    "department": "Ministry of Tribal Affairs",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipguideline.pdf",
+    "source_locator": "Ministry of Tribal Affairs / National Fellowship And Scholarship For Higher Education Of ST Students - Scholarship (Formally Top Class Education For Schedule Tribe Students) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of Tribal Affairs / National Fellowship And Scholarship For Higher Education Of ST Students - Scholarship (Formally Top Class Education For Schedule Tribe Students) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-699bab726bcb27b9243c0806",
+    "name": "Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)",
+    "department": "North Eastern Council(NEC),DoNER",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf",
+    "source_locator": "North Eastern Council(NEC),DoNER / Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "North Eastern Council(NEC),DoNER / Financial Support To The Students Of NER For Higher Professional Courses(NEC Merit Scholarship) (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  },
+  {
+    "id": "nsp-a6a94b1f7aab746f6a7d1457",
+    "name": "Prime Minister'S Scholarship Scheme For Ministry Of Railways (Merit Based Scheme)",
+    "department": "Ministry of Railways (Railway Board)",
+    "jurisdiction": "Central",
+    "stage_tags": [],
+    "academic_year": "2026-27",
+    "application_url": null,
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+    "source_locator": "Ministry of Railways (Railway Board) / Prime Minister'S Scholarship Scheme For Ministry Of Railways (Merit Based Scheme)",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "source_hash": "89a74b45b7a80c88ec92c0c66480791cd4fb0fea8a1da011616fb9dbb62c363d",
+    "facts": [
+      {
+        "kind": "application",
+        "text": "Listed on the National Scholarship Portal.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "Ministry of Railways (Railway Board) / Prime Minister'S Scholarship Scheme For Ministry Of Railways (Merit Based Scheme)"
+      }
+    ],
+    "review_notes": [
+      "Confirm the academic variant, current notification and application window before approval."
+    ]
+  }
+]
