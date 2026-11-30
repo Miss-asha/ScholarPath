@@ -1,0 +1,238 @@
+{
+  "id": "demo-meridian",
+  "name": "Meridian Tuition Fellowship",
+  "department": "ScholarPath fictional programme",
+  "jurisdiction": "Fictional demonstration",
+  "stage_tags": [
+    "Undergraduate"
+  ],
+  "academic_year": "2026-27",
+  "fixture": true,
+  "verified_on": null,
+  "verified_by": null,
+  "reviewed_by": null,
+  "source": {
+    "url": null,
+    "locator": "Fictional workbook · meridian / scheme summary",
+    "retrieved_on": "2026-11-01"
+  },
+  "source_urls": {
+    "guideline": null,
+    "apply": null
+  },
+  "deadline": {
+    "status": "unknown",
+    "as_of": "2026-11-01",
+    "source": null
+  },
+  "rule_versions": [
+    {
+      "id": "historic-2025",
+      "status": "superseded",
+      "valid_from": "2025-01-01",
+      "valid_to": "2025-12-31",
+      "predicates": [
+        {
+          "id": "stage",
+          "attr": "stage",
+          "op": "in",
+          "value": [
+            "Undergraduate"
+          ],
+          "label": "Academic stage",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · meridian / rule stage",
+            "retrieved_on": "2026-11-01"
+          }
+        },
+        {
+          "id": "income",
+          "attr": "family_income",
+          "op": "<=",
+          "value": 220000,
+          "label": "Annual family income",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · meridian / rule income",
+            "retrieved_on": "2026-11-01"
+          }
+        }
+      ],
+      "requires_external": [],
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · meridian / fictional 2025 baseline",
+        "retrieved_on": "2026-11-01"
+      }
+    },
+    {
+      "id": "baseline-2026",
+      "status": "in_force",
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "predicates": [
+        {
+          "id": "stage",
+          "attr": "stage",
+          "op": "in",
+          "value": [
+            "Undergraduate"
+          ],
+          "label": "Academic stage",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · meridian / rule stage",
+            "retrieved_on": "2026-11-01"
+          }
+        },
+        {
+          "id": "income",
+          "attr": "family_income",
+          "op": "<=",
+          "value": 250000,
+          "label": "Annual family income",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · meridian / rule income",
+            "retrieved_on": "2026-11-01"
+          }
+        }
+      ],
+      "requires_external": [],
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · meridian / 2026 baseline",
+        "retrieved_on": "2026-11-01"
+      }
+    },
+    {
+      "id": "scenario-income-revision",
+      "status": "proposed",
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "predicates": [
+        {
+          "id": "stage",
+          "attr": "stage",
+          "op": "in",
+          "value": [
+            "Undergraduate"
+          ],
+          "label": "Academic stage",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · meridian / rule stage",
+            "retrieved_on": "2026-11-01"
+          }
+        },
+        {
+          "id": "income",
+          "attr": "family_income",
+          "op": "<=",
+          "value": 450000,
+          "label": "Annual family income",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · meridian / hypothetical revision / income",
+            "retrieved_on": "2026-11-01"
+          }
+        }
+      ],
+      "requires_external": [],
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · meridian / hypothetical revision",
+        "retrieved_on": "2026-11-01"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "component": "Tuition support",
+      "cost_line": "tuition",
+      "amount": 36000,
+      "cap": 32000,
+      "period": "academic_year",
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · meridian / annual benefits",
+        "retrieved_on": "2026-11-01"
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Academic enrolment evidence",
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · meridian / evidence checklist",
+        "retrieved_on": "2026-11-01"
+      }
+    },
+    {
+      "name": "Income statement",
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · meridian / evidence checklist",
+        "retrieved_on": "2026-11-01"
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "scheme_id": "demo-atlas",
+      "type": "exclusive",
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · meridian / concurrent awards / atlas",
+        "retrieved_on": "2026-11-01"
+      }
+    }
+  ],
+  "test_cases": [
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "family_income": 250000,
+        "marks_percent": 82,
+        "domicile": "Maharashtra"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-29",
+      "expected_state": "eligible",
+      "why": "All written baseline requirements are met."
+    },
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "family_income": 300000,
+        "marks_percent": 82,
+        "domicile": "Maharashtra"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-29",
+      "expected_state": "ineligible",
+      "why": "A required threshold or stage fails."
+    },
+    {
+      "profile": {},
+      "scenario": "in_force",
+      "as_of": "2026-11-29",
+      "expected_state": "insufficient_information",
+      "why": "The academic stage and any thresholds are unknown."
+    },
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "family_income": 300000,
+        "marks_percent": 82,
+        "domicile": "Maharashtra"
+      },
+      "scenario": "with_proposed",
+      "as_of": "2026-11-29",
+      "expected_state": "conditional",
+      "why": "The student falls under the hypothetical ceiling only."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+src/generated/
+.env
+.env.*
+.aws/
+.aws-sam/
+infra/samconfig.toml
+*.pem
+*.key
+*.tsbuildinfo
+test-results/
+playwright-report/
+*.log
+.DS_Store

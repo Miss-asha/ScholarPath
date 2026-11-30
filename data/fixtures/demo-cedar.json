@@ -1,0 +1,139 @@
+{
+  "id": "demo-cedar",
+  "name": "Cedar Research Grant",
+  "department": "ScholarPath fictional programme",
+  "jurisdiction": "Fictional demonstration",
+  "stage_tags": [
+    "Postgraduate",
+    "Doctoral / research"
+  ],
+  "academic_year": "2026-27",
+  "fixture": true,
+  "verified_on": null,
+  "verified_by": null,
+  "reviewed_by": null,
+  "source": {
+    "url": null,
+    "locator": "Fictional workbook · cedar / scheme summary",
+    "retrieved_on": "2026-11-01"
+  },
+  "source_urls": {
+    "guideline": null,
+    "apply": null
+  },
+  "deadline": {
+    "status": "unknown",
+    "as_of": "2026-11-01",
+    "source": null
+  },
+  "rule_versions": [
+    {
+      "id": "baseline-2026",
+      "status": "in_force",
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "predicates": [
+        {
+          "id": "stage",
+          "attr": "stage",
+          "op": "in",
+          "value": [
+            "Postgraduate",
+            "Doctoral / research"
+          ],
+          "label": "Academic stage",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · cedar / rule stage",
+            "retrieved_on": "2026-11-01"
+          }
+        },
+        {
+          "id": "marks",
+          "attr": "marks_percent",
+          "op": ">=",
+          "value": 75,
+          "label": "Previous examination marks",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · cedar / rule marks",
+            "retrieved_on": "2026-11-01"
+          }
+        }
+      ],
+      "requires_external": [
+        {
+          "label": "An independent panel must approve the research plan.",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · cedar / review requirements",
+            "retrieved_on": "2026-11-01"
+          }
+        }
+      ],
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · cedar / 2026 baseline",
+        "retrieved_on": "2026-11-01"
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "component": "Study materials allowance",
+      "cost_line": "maintenance",
+      "amount": null,
+      "cap": null,
+      "period": "academic_year",
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · cedar / annual benefits",
+        "retrieved_on": "2026-11-01"
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Research proposal",
+      "source": {
+        "url": null,
+        "locator": "Fictional workbook · cedar / evidence checklist",
+        "retrieved_on": "2026-11-01"
+      }
+    }
+  ],
+  "conflicts": [],
+  "test_cases": [
+    {
+      "profile": {
+        "stage": "Postgraduate",
+        "family_income": 300000,
+        "marks_percent": 82,
+        "domicile": "Maharashtra"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-29",
+      "expected_state": "conditional",
+      "why": "A research panel must approve the plan."
+    },
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "family_income": 300000,
+        "marks_percent": 82,
+        "domicile": "Maharashtra"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-29",
+      "expected_state": "ineligible",
+      "why": "The stage is outside the fictional research programme."
+    },
+    {
+      "profile": {},
+      "scenario": "in_force",
+      "as_of": "2026-11-29",
+      "expected_state": "insufficient_information",
+      "why": "Both stage and marks are unknown."
+    }
+  ]
+}
