@@ -300,6 +300,10 @@
                     "stage",
                     "family_income",
                     "marks_percent",
+                    "board_percentile",
+                    "entry_marks",
+                    "attendance_percent",
+                    "application_kind",
                     "domicile",
                     "category",
                     "course_type",
@@ -400,6 +404,9 @@
               ],
               "additionalProperties": false
             }
+          },
+          "logic": {
+            "$ref": "#/$defs/__schema0"
           },
           "requires_external": {
             "type": "array",
@@ -507,9 +514,63 @@
               }
             ]
           },
+          "alternative_group": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]{0,79}$"
+          },
           "period": {
             "type": "string",
-            "const": "academic_year"
+            "enum": [
+              "academic_year",
+              "monthly"
+            ]
+          },
+          "duration": {
+            "type": "object",
+            "properties": {
+              "months": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 12
+              },
+              "source": {
+                "type": "object",
+                "properties": {
+                  "url": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "format": "uri"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000
+                  },
+                  "retrieved_on": {
+                    "type": "string",
+                    "format": "date",
+                    "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+                  }
+                },
+                "required": [
+                  "url",
+                  "locator",
+                  "retrieved_on"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "months",
+              "source"
+            ],
+            "additionalProperties": false
           },
           "source": {
             "type": "object",
@@ -565,6 +626,16 @@
             "minLength": 1,
             "maxLength": 1000
           },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "preparation": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
           "source": {
             "type": "object",
             "properties": {
@@ -613,6 +684,14 @@
           "scheme_id": {
             "type": "string",
             "pattern": "^[a-z][a-z0-9-]{0,79}$"
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "application",
+              "award",
+              "disbursement"
+            ]
           },
           "type": {
             "type": "string",
@@ -750,6 +829,28 @@
                 "minimum": 0,
                 "maximum": 100
               },
+              "board_percentile": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "entry_marks": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "attendance_percent": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "application_kind": {
+                "type": "string",
+                "enum": [
+                  "Fresh",
+                  "Renewal"
+                ]
+              },
               "domicile": {
                 "type": "string",
                 "minLength": 1,
@@ -834,5 +935,49 @@
     "conflicts",
     "test_cases"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "$defs": {
+    "__schema0": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{0,79}$"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "all": {
+              "minItems": 1,
+              "maxItems": 100,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema0"
+              }
+            }
+          },
+          "required": [
+            "all"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "any": {
+              "minItems": 1,
+              "maxItems": 100,
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema0"
+              }
+            }
+          },
+          "required": [
+            "any"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
 }

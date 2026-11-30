@@ -12,7 +12,7 @@ export function validateCollection(records: unknown[], fixture: boolean): Scheme
     for (const edge of scheme.conflicts) {
       const other = byId.get(edge.scheme_id)
       if (!other) throw new Error('Missing compatibility target: ' + edge.scheme_id)
-      const reciprocal = other.conflicts.find(row => row.scheme_id === scheme.id)
+      const reciprocal = other.conflicts.find(row => row.scheme_id === scheme.id && row.scope === edge.scope)
       if (reciprocal && reciprocal.type !== edge.type) throw new Error('Conflicting compatibility evidence for ' + other.id)
     }
     for (const group of scheme.excluded_groups ?? []) {

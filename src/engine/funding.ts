@@ -1,7 +1,26 @@
-import { costLines, type CostLine, type Evaluation, type Scheme, type Source, type State } from './index'
+import { costLines, type Benefit, type CostLine, type Evaluation, type Scheme, type Source, type State } from './index'
 
 export type Costs = Record<CostLine, number>
 export const exactSearchLimit = 18
+
+/** Caps use the same period as the stated rate. Monthly terms need a cited number of payable months. */
+export function annualBenefit(benefit: Benefit): number | null {
+  if (benefit.alternative_group || benefit.amount === null) return null
+  const rate = Math.min(benefit.amount, benefit.cap ?? Infinity)
+  if (benefit.period === 'academic_year') return rate
+  return benefit.duration ? rate * benefit.duration.months : null
+}
+
+export function annualSchemeBenefit(scheme: Scheme): number | null {
+  if (!scheme.benefits.length) return null
+  let total = 0
+  for (const benefit of scheme.benefits) {
+    const value = annualBenefit(benefit)
+    if (value === null) return null
+    total += value
+  }
+  return total
+}
 
 const emptyCosts = (): Costs => ({ tuition: 0, exam: 0, hostel: 0, maintenance: 0, other: 0 })
 const sum = (lines: Costs) => costLines.reduce((total, line) => total + lines[line], 0)
@@ -31,10 +50,15 @@ export interface Relationship {
 export function relationship(left: Scheme, right: Scheme): Relationship {
   const forward = left.conflicts.filter(edge => edge.scheme_id === right.id)
   const backward = right.conflicts.filter(edge => edge.scheme_id === left.id)
-  const evidence = [...forward, ...backward]
+  const evidence = [...forward, ...backward].filter(edge => edge.scope !== 'application')
+  function permitsReceipt(edges: Scheme['conflicts']) {
+    const supported = edges.filter(edge => edge.type === 'compatible')
+    return supported.some(edge => !edge.scope) ||
+      (supported.some(edge => edge.scope === 'award') && supported.some(edge => edge.scope === 'disbursement'))
+  }
   let type: Relationship['type'] = 'unknown'
   if (evidence.some(edge => edge.type === 'exclusive')) type = 'exclusive'
-  else if (forward.length && backward.length && evidence.every(edge => edge.type === 'compatible')) {
+  else if (permitsReceipt(forward) && permitsReceipt(backward) && evidence.every(edge => edge.type === 'compatible')) {
     type = 'compatible'
   }
   return { left: left.id, right: right.id, type, sources: evidence.map(edge => edge.source) }
@@ -44,6 +68,8 @@ export interface IndividualFunding {
   id: string
   state: State | null
   knownCoverage: number | null
+  byLine: Costs | null
+  eligibleForEstimate: boolean
   unpriced: string[]
   selected: boolean
   reason: string
@@ -73,15 +99,15 @@ function individualCoverage(scheme: Scheme, costs: Costs) {
   const unpriced: string[] = []
   let priced = false
   for (const benefit of scheme.benefits) {
-    if (benefit.amount === null) {
+    const annual = annualBenefit(benefit)
+    if (annual === null) {
       unpriced.push(benefit.component)
       continue
     }
     priced = true
     const line = benefit.cost_line
     const budget = costs[line]
-    const limit = benefit.cap === null ? budget : Math.min(paise(benefit.cap), budget)
-    const incremental = Math.min(paise(benefit.amount), limit, budget - lines[line])
+    const incremental = Math.min(paise(annual), budget - lines[line])
     lines[line] += incremental
   }
   if (!scheme.benefits.length) unpriced.push('Benefit amount unavailable')
@@ -118,7 +144,8 @@ export function optimizeFunding(
     const { lines, unpriced, priced } = individualCoverage(scheme, spending)
     const knownCoverage = priced ? sum(lines) / 100 : null
     const row: IndividualFunding = {
-      id: scheme.id, state, knownCoverage, unpriced, selected: false,
+      id: scheme.id, state, knownCoverage, byLine: priced ? mapCosts(lines, value => value / 100) : null,
+      eligibleForEstimate: false, unpriced, selected: false,
       reason: state ? exclusion[state] : 'No evaluation available',
     }
     individuals.push(row)
@@ -132,6 +159,7 @@ export function optimizeFunding(
       row.reason = 'Benefit amount needs verification'
       continue
     }
+    row.eligibleForEstimate = true
     bestSingle = Math.max(bestSingle ?? 0, knownCoverage)
     if (knownCoverage > 0) candidates.push({ id: scheme.id, lines })
     else row.reason = 'No additional coverage for the costs entered'

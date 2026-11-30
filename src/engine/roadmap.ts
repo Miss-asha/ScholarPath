@@ -21,6 +21,7 @@ export interface StageAssumptions {
   stage?: Stage
   family_income?: number
   marks_percent?: number
+  course_type?: string
 }
 
 export interface StagePlan {
@@ -42,7 +43,7 @@ export function buildRoadmap(
     const stage = assumptions.stage && choices.includes(assumptions.stage)
       ? assumptions.stage : nextStage(previousStage)
     if (!stage) break
-    profiles.push({ ...profile, ...assumptions, stage })
+    profiles.push({ ...profile, ...assumptions, stage, course_type: assumptions.course_type, institution_type: undefined })
   }
   return profiles.map(student => {
     const records = student.stage && stages.includes(student.stage)

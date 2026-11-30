@@ -20,6 +20,10 @@ export const profileSchema = z.strictObject({
   stage: z.enum(stages).optional(),
   family_income: rupees.optional(),
   marks_percent: percent.optional(),
+  board_percentile: percent.optional(),
+  entry_marks: percent.optional(),
+  attendance_percent: percent.optional(),
+  application_kind: z.enum(['Fresh','Renewal']).optional(),
   domicile: categoryText.optional(),
   category: categoryText.optional(),
   course_type: categoryText.optional(),
@@ -60,7 +64,7 @@ const predicateSchema = z.strictObject({
   source: sourceSchema,
 }).superRefine((predicate, ctx) => {
   const { attr, op, value } = predicate
-  const numeric = attr === 'family_income' || attr === 'marks_percent'
+  const numeric = ['family_income','marks_percent','board_percentile','entry_marks','attendance_percent'].includes(attr)
   if ((op === 'in') !== Array.isArray(value) || (!numeric && op !== 'in' && op !== '==')) {
     ctx.addIssue({ code: 'custom', message: 'Operator and operand shape must match the profile attribute' })
   }
@@ -70,6 +74,13 @@ const predicateSchema = z.strictObject({
   }
 })
 export type Predicate = z.infer<typeof predicateSchema>
+export type RuleExpression = string | { all: RuleExpression[] } | { any: RuleExpression[] }
+const expression: z.ZodType<RuleExpression> = z.lazy(() => z.union([
+  identifier,
+  z.strictObject({ all: z.array(expression).min(1).max(100) }),
+  z.strictObject({ any: z.array(expression).min(1).max(100) }),
+]))
+
 const ruleVersionSchema = z.strictObject({
   id: identifier,
   status: z.enum(['in_force', 'proposed', 'superseded', 'suspended']),
@@ -77,6 +88,7 @@ const ruleVersionSchema = z.strictObject({
   valid_to: isoDate.nullable().optional(),
   source: sourceSchema,
   predicates: z.array(predicateSchema).min(1).max(100),
+  logic: expression.optional(),
   requires_external: z.array(z.strictObject({ label: description, source: sourceSchema })),
 }).superRefine((version, ctx) => {
   if (version.valid_to && version.valid_to < version.valid_from) {
@@ -88,6 +100,24 @@ const ruleVersionSchema = z.strictObject({
   if (new Set(version.predicates.map(p => p.id)).size !== version.predicates.length) {
     ctx.addIssue({ code: 'custom', message: 'Predicate ids must be unique within a rule version' })
   }
+  if (version.logic !== undefined) {
+    const referenced = new Set<string>()
+    const requiredStages = new Set(version.predicates.filter(p => p.attr === 'stage').map(p => p.id))
+    function requiresStage(node: RuleExpression): boolean {
+      if (typeof node === 'string') {
+        referenced.add(node)
+        return requiredStages.has(node)
+      }
+      const branches = ('all' in node ? node.all : node.any).map(requiresStage)
+      return 'all' in node ? branches.some(Boolean) : branches.every(Boolean)
+    }
+    if (!requiresStage(version.logic)) {
+      ctx.addIssue({ code: 'custom', message: 'Every qualifying path must include an academic stage' })
+    }
+    if (referenced.size !== version.predicates.length || version.predicates.some(p => !referenced.has(p.id))) {
+      ctx.addIssue({ code: 'custom', message: 'Logic must refer to all and only the cited predicates of this version' })
+    }
+  }
 })
 export type RuleVersion = z.infer<typeof ruleVersionSchema>
 const benefitSchema = z.strictObject({
@@ -95,8 +125,14 @@ const benefitSchema = z.strictObject({
   cost_line: z.enum(costLines),
   amount: rupees.nullable(),
   cap: rupees.nullable(),
-  period: z.literal('academic_year'),
+  alternative_group: identifier.optional(),
+  period: z.enum(['academic_year', 'monthly']),
+  duration: z.strictObject({ months: z.number().int().min(1).max(12), source: sourceSchema }).optional(),
   source: sourceSchema,
+}).superRefine((benefit, ctx) => {
+  if (benefit.period === 'academic_year' && benefit.duration) {
+    ctx.addIssue({ code: 'custom', message: 'A payment duration belongs only on a monthly rate' })
+  }
 })
 export type Benefit = z.infer<typeof benefitSchema>
 const schemeShape = z.strictObject({
@@ -119,9 +155,12 @@ const schemeShape = z.strictObject({
   }),
   rule_versions: z.array(ruleVersionSchema).min(1),
   benefits: z.array(benefitSchema),
-  documents: z.array(z.strictObject({ name: description, source: sourceSchema })),
+  documents: z.array(z.strictObject({
+    name: description, reason: description.optional(), preparation: description.optional(), source: sourceSchema,
+  })),
   conflicts: z.array(z.strictObject({
     scheme_id: identifier,
+    scope: z.enum(['application','award','disbursement']).optional(),
     type: z.enum(['compatible', 'exclusive', 'unknown']),
     source: sourceSchema,
   })),
@@ -145,6 +184,7 @@ export function sourcesFor(scheme: Scheme): Source[] {
     ...(scheme.deadline.source ? [scheme.deadline.source] : []),
     ...scheme.rule_versions.flatMap(v => [v.source, ...v.predicates.map(p => p.source), ...v.requires_external.map(c => c.source)]),
     ...[...scheme.benefits, ...scheme.documents, ...scheme.conflicts].map(item => item.source),
+    ...scheme.benefits.flatMap(benefit => benefit.duration ? [benefit.duration.source] : []),
     ...(scheme.excluded_groups ?? []).map(group => group.source),
   ]
 }
@@ -168,8 +208,8 @@ export const schemeSchema = schemeShape.superRefine((scheme, ctx) => {
     }
   }
   if (scheme.deadline.status !== 'unknown' && !scheme.deadline.source) fail('Known deadline status needs dated evidence')
-  const targets = scheme.conflicts.map(edge => edge.scheme_id)
-  if (targets.includes(scheme.id) || new Set(targets).size !== targets.length) fail('Compatibility edges must have unique, distinct targets')
+  const targets = scheme.conflicts.map(edge => edge.scheme_id + "/" + (edge.scope ?? "receipt"))
+  if (scheme.conflicts.some(edge => edge.scheme_id === scheme.id) || new Set(targets).size !== targets.length) fail('Compatibility edges must have unique, distinct targets')
   for (const group of scheme.excluded_groups ?? []) {
     if (!group.scheme_ids.includes(scheme.id) || new Set(group.scheme_ids).size !== group.scheme_ids.length) {
       fail('An excluded group must contain its owner and list each member once')

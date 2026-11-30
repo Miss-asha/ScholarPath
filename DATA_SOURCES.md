@@ -1,6 +1,13 @@
-# Scholarship data and human review
+## Release snapshot · 30 November 2026
 
-The first build contains **zero human-verified schemes** and **five fictional records**. Verified mode reads `src/generated/pack.json`. Demo mode explicitly loads `demo-pack.json`. Demo locators identify a fictional workbook and never link to an application. The SHA-256 digest in `pack-meta.json` identifies the exact bytes of the verified pack.
+The current release has 23 manually researched candidates, 31 extracted NSP cards, 8 documented catalogue overlaps, 2 detailed pending drafts, 6 fictional records and 0 approved schemes. The original listing parser returned 44 distinct IDs. Replay identified 15 non-card headings and recovered distinct academic variants previously collapsed by ID truncation. Extraction now uses department accordion sections, card-local specification links and content-derived IDs. Uncertain stage tags stay empty. The saved Students page supplies application notices and does not contribute scholarship cards. See [the verification queue](HUMAN_REVIEW_QUEUE.md) for stage-specific rules and deadline conflicts.
+
+﻿# Scholarship data and human review
+
+The first build contains **zero human-verified schemes** and **six fictional records**. Verified mode reads `src/generated/pack.json`. Demo mode explicitly loads `demo-pack.json`. Demo locators identify a fictional workbook and never link to an application. The SHA-256 digest in `pack-meta.json` identifies the exact bytes of the verified pack.
+
+## Status update (2026-11-30)
+Six fictional fixtures are validated and pass all data tests. Two review-ready records have been structured in `data/review/` with full official citations, properly-shaped predicates, and test cases covering all four eligibility outcomes. These require two-person human sign-off per `HUMAN_REVIEW_QUEUE.md` before moving to `data/schemes/`. The candidates catalog at `data/candidates/catalog.json` contains 10 schemes with extracted facts and official source links.
 
 ## Review queue
 

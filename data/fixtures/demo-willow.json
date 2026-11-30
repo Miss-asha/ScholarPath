@@ -33,6 +33,7 @@
       "status": "in_force",
       "valid_from": "2026-01-01",
       "valid_to": null,
+      "logic": { "all": ["stage", { "any": ["income", "marks"] }] },
       "predicates": [
         {
           "id": "stage",
@@ -59,6 +60,18 @@
           "source": {
             "url": null,
             "locator": "Fictional workbook · willow / rule income",
+            "retrieved_on": "2026-11-01"
+          }
+        },
+        {
+          "id": "marks",
+          "attr": "marks_percent",
+          "op": ">=",
+          "value": 95,
+          "label": "Academic distinction route",
+          "source": {
+            "url": null,
+            "locator": "Fictional workbook · willow / alternative academic route",
             "retrieved_on": "2026-11-01"
           }
         }
@@ -119,6 +132,13 @@
     }
   ],
   "test_cases": [
+    {
+      "profile": { "stage": "Diploma", "marks_percent": 95 },
+      "scenario": "in_force",
+      "as_of": "2026-11-29",
+      "expected_state": "eligible",
+      "why": "The fictional academic distinction route suffices even with household income unspecified."
+    },
     {
       "profile": {
         "stage": "Undergraduate",

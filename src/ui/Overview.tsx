@@ -1,19 +1,22 @@
+import HeroCarousel from './HeroCarousel'
 import { ArrowRight, ArrowUpRight, CalendarRange, ChartNoAxesColumnIncreasing, FlaskConical, Landmark, MapPin, Route } from 'lucide-react'
+import { SessionSnapshot, type WorkspaceProps } from './StudentWorkspace'
 
-type Destination = 'profile'|'policy'|'funding'|'roadmap'|'results'
-export default function Overview({go,enterDemo,verifiedCount,demo}:{go:(view:Destination)=>void;enterDemo:()=>void;verifiedCount:number;demo:boolean}) {
+export default function Overview(props: WorkspaceProps & {enterDemo:()=>void;verifiedCount:number}) {
+  const {go,enterDemo,verifiedCount,demo,session}=props
   return <>
     <section className="hero">
-      <img src="/campus.jpg" className="campus-art" alt="" fetchPriority="high" width="1536" height="1024"/>
+      <HeroCarousel/>
       <div className="hero-content">
         <p className="hero-meta"><MapPin size={15}/> Central &amp; Maharashtra schemes</p>
         <h1>A clearer path to<br/><em>education funding.</em></h1>
         <p className="hero-lead">Understand which scholarships fit, see the rules behind each decision, and plan for what comes next.</p>
-        <div className="action-row"><button className="hero-primary" onClick={()=>go('profile')}>Check my eligibility <ArrowRight size={17}/></button>
-          <button className="hero-secondary" onClick={enterDemo}><FlaskConical size={16}/>Explore demo</button></div>
+        <div className="action-row"><button className="hero-primary" onClick={()=>go(session.assessed?'profile':'assessment')}>{session.assessed?'Continue my assessment':'Check my eligibility'} <ArrowRight size={17}/></button>
+          {demo?<button className="hero-secondary" onClick={()=>go('policy')}><CalendarRange size={16}/>Compare policies</button>:<button className="hero-secondary" onClick={enterDemo}><FlaskConical size={16}/>Explore demo</button>}</div>
       </div>
     </section>
 
+    {session.assessed && <SessionSnapshot {...props}/>}
     <section className="workspace-section">
       <div className="section-title"><div><p className="eyebrow">Decision tools</p><h2>Your planning workspace</h2></div></div>
       <div className="tool-grid">
@@ -35,8 +38,9 @@ export default function Overview({go,enterDemo,verifiedCount,demo}:{go:(view:Des
       </div>
     </section>
     <section className="coverage"><div className="coverage-icon"><Landmark size={24}/></div><div className="coverage-copy"><h2>Scholarship coverage</h2><p>{verifiedCount > 0 ? verifiedCount + ' human-verified scheme records in the current collection.' : 'Central and Maharashtra government records are awaiting human verification.'}</p></div>
-      <button className="inline-action" onClick={()=>go('results')}>{demo ? 'View demo results' : 'View records'} <ArrowRight size={15}/></button>
+      <button className="inline-action" onClick={()=>go('results')}>{demo ? 'View demo results' : 'Explore scholarships'} <ArrowRight size={15}/></button>
     </section>
+    <div className="stage-coverage"><div><strong>Academic-stage model</strong><p>Source coverage varies by stage.</p></div><div className="stage-range"><span>School · Class 1–12</span><span>Diploma</span><span>Undergraduate</span><span>Postgraduate</span><span>Doctoral</span></div><button className="inline-action" onClick={()=>go('methodology')}>See coverage <ArrowRight size={14}/></button></div>
   </>
 }
 

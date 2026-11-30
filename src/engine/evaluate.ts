@@ -1,17 +1,39 @@
 import { z } from 'zod'
 import { isoDate, profileSchema, scenarios, schemeSchema } from './schema'
-import type { Predicate, Profile, RuleVersion, Scenario, Scheme, Source, State } from './schema'
+import type { Predicate, Profile, RuleExpression, RuleVersion, Scenario, Scheme, Source, State } from './schema'
 
 export type Truth = 'TRUE' | 'FALSE' | 'UNKNOWN'
 export interface ProofPredicate extends Predicate {
   actual: string | number | boolean | null
   result: Truth
 }
+export type ProofTree =
+  | { kind: 'predicate'; result: Truth; predicate: ProofPredicate }
+  | { kind: 'all' | 'any'; result: Truth; children: ProofTree[] }
+
+function buildProof(node: RuleExpression, leaves: Map<string, ProofPredicate>): ProofTree {
+  if (typeof node === 'string') {
+    const predicate = leaves.get(node)!
+    return { kind: 'predicate', result: predicate.result, predicate }
+  }
+  const all = 'all' in node
+  const children = (all ? node.all : node.any).map(child => buildProof(child, leaves))
+  const decisive = all ? 'FALSE' : 'TRUE'
+  const result = children.some(child => child.result === decisive) ? decisive
+    : children.some(child => child.result === 'UNKNOWN') ? 'UNKNOWN' : all ? 'TRUE' : 'FALSE'
+  return { kind: all ? 'all' : 'any', result, children }
+}
+
+// Once an alternative succeeds its other branches carry no unmet requirements.
+function unresolvedLeaves(node: ProofTree): ProofPredicate[] {
+  if (node.result === 'TRUE') return []
+  return node.kind === 'predicate' ? [node.predicate] : node.children.flatMap(unresolvedLeaves)
+}
 export interface Evaluation {
   scheme_id: string
   state: State
   rule_version_used: string | null
-  proof: { result: Truth; predicates: ProofPredicate[] }
+  proof: { result: Truth; predicates: ProofPredicate[]; tree?: ProofTree }
   missing_information: (keyof Profile)[]
   counterfactuals: string[]
   limitations: string[]
@@ -78,8 +100,10 @@ function evaluateOne(profile: Profile, scheme: Scheme, scenario: Scenario, asOf:
     }
   }
   const predicates = version.predicates.map(p => prove(p, profile))
-  const missing = predicates.filter(p => p.result === 'UNKNOWN').map(p => p.attr)
-  const result: Truth = predicates.some(p => p.result === 'FALSE') ? 'FALSE' : missing.length ? 'UNKNOWN' : 'TRUE'
+  const tree = buildProof(version.logic ?? { all: predicates.map(p => p.id) }, new Map(predicates.map(p => [p.id, p])))
+  const unresolved = [...new Map(unresolvedLeaves(tree).map(p => [p.id, p])).values()]
+  const missing = unresolved.filter(p => p.result === 'UNKNOWN').map(p => p.attr)
+  const result = tree.result
   let state: State = 'eligible'
   if (result === 'FALSE') state = 'ineligible'
   else if (result === 'UNKNOWN') state = 'insufficient_information'
@@ -91,8 +115,8 @@ function evaluateOne(profile: Profile, scheme: Scheme, scenario: Scenario, asOf:
   const cited = [version.source, ...predicates.map(p => p.source), ...version.requires_external.map(c => c.source)]
   const citations = [...new Map(cited.map(s => [JSON.stringify(s), s])).values()]
   return {
-    scheme_id: scheme.id, state, rule_version_used: version.id, proof: { result, predicates },
-    missing_information: [...new Set(missing)], counterfactuals: predicates.flatMap(counterfactual),
+    scheme_id: scheme.id, state, rule_version_used: version.id, proof: { result, predicates, tree },
+    missing_information: [...new Set(missing)], counterfactuals: unresolved.flatMap(counterfactual),
     limitations, citations,
   }
 }

@@ -14,3 +14,7 @@ test-results/
 playwright-report/
 *.log
 .DS_Store
+*.zip
+*.mp4
+__pycache__/
+.npm/

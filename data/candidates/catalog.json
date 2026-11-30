@@ -1,0 +1,1104 @@
+[
+  {
+    "id": "mh-shinde-fee",
+    "name": "Maharshi Vitthal Ramji Shinde Pre-Matric Education Fee and Examination Fee Reimbursement",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 1–5",
+      "Class 6–8",
+      "Class 9–10",
+      "SSC"
+    ],
+    "academic_year": null,
+    "application_url": null,
+    "guideline_url": "https://socialwelfare.maharashtra.gov.in/en/scheme/maharshi-vitthal-ramji-shinde-pre-matric-education-fee-and-examination-fee-reimbursement/",
+    "source_locator": "Key Conditions, bullets 1–3",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "Scheduled Caste pupils in standards 1–10 are covered. For specified private unaided schools the page introduces a below-poverty-line condition.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/maharshi-vitthal-ramji-shinde-pre-matric-education-fee-and-examination-fee-reimbursement/",
+        "locator": "Key Conditions, bullets 1–3"
+      },
+      {
+        "kind": "geography",
+        "text": "The student's parents must reside in Maharashtra.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/maharshi-vitthal-ramji-shinde-pre-matric-education-fee-and-examination-fee-reimbursement/",
+        "locator": "Key Conditions, bullet 2"
+      },
+      {
+        "kind": "benefit",
+        "text": "The page lists monthly rates of ₹100 in standards 1–4, ₹150 in 5–7 and ₹200 in 8–10, each for ten months.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/maharshi-vitthal-ramji-shinde-pre-matric-education-fee-and-examination-fee-reimbursement/",
+        "locator": "Nature of Benefits, reimbursement rate table"
+      },
+      {
+        "kind": "application",
+        "text": "Ask the district Social Welfare Officer about the applicable school process.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/maharshi-vitthal-ramji-shinde-pre-matric-education-fee-and-examination-fee-reimbursement/",
+        "locator": "Contact and How To Apply"
+      }
+    ],
+    "review_notes": [
+      "Check the 2011 resolution and subsequent amendments for school-type distinctions and currently payable rates."
+    ]
+  },
+  {
+    "id": "mh-savitribai-school",
+    "name": "Savitribai Phule Scholarship Scheme",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 1–5",
+      "Class 6–8",
+      "Class 9–10",
+      "SSC"
+    ],
+    "academic_year": null,
+    "application_url": null,
+    "guideline_url": "https://socialwelfare.maharashtra.gov.in/en/scheme/savitribai-phule-scholarship-scheme/",
+    "source_locator": "Main Objective and Key Conditions",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "This school programme covers girls in the specified backward-class groups in standards 5–10. The summary specifies no marks or income test.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/savitribai-phule-scholarship-scheme/",
+        "locator": "Main Objective and Key Conditions"
+      },
+      {
+        "kind": "benefit",
+        "text": "The stated monthly amount for ten months is ₹60 in standards 5–7 and ₹100 in standards 8–10.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/savitribai-phule-scholarship-scheme/",
+        "locator": "Nature of Benefits"
+      },
+      {
+        "kind": "application",
+        "text": "The principal submits a combined school proposal.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/savitribai-phule-scholarship-scheme/",
+        "locator": "Key Conditions, bullets 2–3"
+      }
+    ],
+    "review_notes": [
+      "Class 5 is the only included year within the Class 1–5 stage. Resolve the separate SC pre-matric interaction for standards 9–10 before approval."
+    ]
+  },
+  {
+    "id": "mh-sc-prematric-ix-x",
+    "name": "Pre-Matric Scholarship for Scheduled Caste Students in 9th and 10th Standards",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 9–10",
+      "SSC"
+    ],
+    "academic_year": null,
+    "application_url": null,
+    "guideline_url": "https://socialwelfare.maharashtra.gov.in/en/scheme/pre-matric-scholarship-for-scheduled-caste-students-in-9th-and-10th-standards/",
+    "source_locator": "Key Conditions of the Scheme, bullets 1–3",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The state page describes SC pupils at recognised schools and specifies a ₹2 lakh parental-income ceiling.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/pre-matric-scholarship-for-scheduled-caste-students-in-9th-and-10th-standards/",
+        "locator": "Key Conditions of the Scheme, bullets 1–3"
+      },
+      {
+        "kind": "compatibility",
+        "text": "The note excludes simultaneous receipt with the state Savitribai Phule scholarship for the overlapping pupils.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/pre-matric-scholarship-for-scheduled-caste-students-in-9th-and-10th-standards/",
+        "locator": "Note following Key Conditions"
+      },
+      {
+        "kind": "benefit",
+        "text": "Ten-month support and additional specified disability allowances are described. The annual books-grant arithmetic on the page is inconsistent.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/pre-matric-scholarship-for-scheduled-caste-students-in-9th-and-10th-standards/",
+        "locator": "Nature of Benefits, items 1–2"
+      }
+    ],
+    "review_notes": [
+      "Reconcile the cited 2013 resolution with later central guidelines. Check whether the current limit or rates have changed."
+    ]
+  },
+  {
+    "id": "mh-secondary-merit",
+    "name": "Scholarship for Students in Secondary Schools",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 1–5",
+      "Class 6–8",
+      "Class 9–10",
+      "SSC"
+    ],
+    "academic_year": null,
+    "application_url": null,
+    "guideline_url": "https://socialwelfare.maharashtra.gov.in/en/scheme/scholarship-for-students-in-secondary-schools/",
+    "source_locator": "Key Conditions, bullets 1–3",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The scheme covers backward-class pupils in standards 5–10 at recognised schools. Prior marks of at least 50% and first or second rank within the relevant group are listed.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/scholarship-for-students-in-secondary-schools/",
+        "locator": "Key Conditions, bullets 1–3"
+      },
+      {
+        "kind": "benefit",
+        "text": "The page gives ten monthly instalments of ₹50 for standards 5–7 or ₹100 for standards 8–10.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/scholarship-for-students-in-secondary-schools/",
+        "locator": "Nature of Benefits"
+      },
+      {
+        "kind": "application",
+        "text": "Students do not make individual applications under the published conditions.",
+        "url": "https://socialwelfare.maharashtra.gov.in/en/scheme/scholarship-for-students-in-secondary-schools/",
+        "locator": "Key Conditions, final bullet"
+      }
+    ],
+    "review_notes": [
+      "Confirm how the school establishes rank and who submits the nomination. The stage tag Class 1–5 refers to class 5 only."
+    ]
+  },
+  {
+    "id": "mh-goi-postmatric-sc",
+    "name": "Government of India Post-Matric Scholarship",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 11–12",
+      "HSC",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+    "source_locator": "Eligibility, items 1–4",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "SC or Neo-Buddhist applicants must have completed SSC or equivalent. The listed annual family-income limit is ₹2.5 lakh inclusive.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+        "locator": "Eligibility, items 1–4"
+      },
+      {
+        "kind": "geography",
+        "text": "Maharashtra residence is required. The scheme page separately addresses studies outside the state.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+        "locator": "Eligibility, items 3 and 6"
+      },
+      {
+        "kind": "benefit",
+        "text": "Admissible compulsory fees and a maintenance allowance are listed. Rates vary by course group and residence.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+        "locator": "Benefits, items 1–3"
+      },
+      {
+        "kind": "documents",
+        "text": "The checklist includes income and caste certificates, examination marksheets and, where applicable, hostel evidence.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+        "locator": "Documents Required"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Check each recognised course, failure rule and maintenance rate against the applicable year's signed resolution."
+    ]
+  },
+  {
+    "id": "mh-postmatric-freeship",
+    "name": "Post-Matric Tuition Fee and Examination Fee (Freeship)",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 11–12",
+      "HSC",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+    "source_locator": "Eligibility, bullets 1–7",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The summary lists SC or Neo-Buddhist applicants with annual family income above ₹2.5 lakh and an SSC-equivalent pass. Professional courses require CAP admission.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+        "locator": "Eligibility, bullets 1–7"
+      },
+      {
+        "kind": "geography",
+        "text": "Both Maharashtra residence and a recognised institution in Maharashtra are specified.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+        "locator": "Eligibility, bullets 3 and 5"
+      },
+      {
+        "kind": "benefit",
+        "text": "Reimbursement covers compulsory tuition, examination and other required institutional fees.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+        "locator": "Benefits"
+      },
+      {
+        "kind": "documents",
+        "text": "Caste validity, income evidence and marksheets appear in the checklist. CAP allotment evidence is listed for the admission route.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+        "locator": "Documents Required"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Confirm the current income division, covered courses and fee components."
+    ]
+  },
+  {
+    "id": "mh-postmatric-disability",
+    "name": "Post-Matric Scholarship for Persons with Disability",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate",
+      "Doctoral / research"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABCC44582035F06CB9B6B2704869FE16E9E8F561A36261D4D",
+    "source_locator": "Eligibility, disability, institution and employment bullets",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The page specifies a disability assessment of at least 40%, recognised study and restrictions on full-time employment and repeat study.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABCC44582035F06CB9B6B2704869FE16E9E8F561A36261D4D",
+        "locator": "Eligibility, disability, institution and employment bullets"
+      },
+      {
+        "kind": "geography",
+        "text": "Students resident in Maharashtra may study at a recognised institution outside the state.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABCC44582035F06CB9B6B2704869FE16E9E8F561A36261D4D",
+        "locator": "Eligibility, residence and out-of-state study bullets"
+      },
+      {
+        "kind": "benefit",
+        "text": "Maintenance depends on course group, residence and eligible months. The page also identifies compulsory fees.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABCC44582035F06CB9B6B2704869FE16E9E8F561A36261D4D",
+        "locator": "Benefits, items 1–3"
+      },
+      {
+        "kind": "compatibility",
+        "text": "The eligibility section names the Shahu Maharaj merit programme as an application exception. The exact variant and payment conditions require reconciliation.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ABCC44582035F06CB9B6B2704869FE16E9E8F561A36261D4D",
+        "locator": "Eligibility, concurrent applications bullet"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Review disability documentation, exceptions on failing a course and degree-specific conditions."
+    ]
+  },
+  {
+    "id": "mh-postmatric-tribal",
+    "name": "Post Matric Scholarship Scheme (Government of India)",
+    "department": "Tribal Development Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 11–12",
+      "HSC",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772",
+    "source_locator": "Eligibility",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The entry lists ST applicants who have passed standard 10 and whose family income is at most ₹2.5 lakh. It includes a consecutive study-gap restriction.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772",
+        "locator": "Eligibility"
+      },
+      {
+        "kind": "benefit",
+        "text": "The list includes residence-dependent group rates and separate allowances for specific study expenses.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772",
+        "locator": "Benefits, group rates and additional allowances"
+      },
+      {
+        "kind": "documents",
+        "text": "The checklist asks for caste and income evidence and a previous marksheet, with caste validity for professional courses.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772",
+        "locator": "Documents Required"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Verify the applicable course groups, rate period and rules after a study gap."
+    ]
+  },
+  {
+    "id": "mh-freeship-tribal",
+    "name": "Tuition Fee and Exam Fee for Tribal Students (Freeship)",
+    "department": "Tribal Development Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE7C10C1B9446574716EB93196C4CB29808753F77C61BEF29",
+    "source_locator": "Eligibility and Renewal Policy",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The listing specifies ST students whose annual family income exceeds ₹2.5 lakh; renewal depends on passing the previous examination.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE7C10C1B9446574716EB93196C4CB29808753F77C61BEF29",
+        "locator": "Eligibility and Renewal Policy"
+      },
+      {
+        "kind": "benefit",
+        "text": "Tuition and examination fees follow the approved college fee schedule.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE7C10C1B9446574716EB93196C4CB29808753F77C61BEF29",
+        "locator": "Benefits"
+      },
+      {
+        "kind": "documents",
+        "text": "A caste certificate, caste validity and previous marksheet are listed.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE7C10C1B9446574716EB93196C4CB29808753F77C61BEF29",
+        "locator": "Documents Required"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Confirm the full list of eligible post-matric courses. Current stage tags are research leads."
+    ]
+  },
+  {
+    "id": "mh-postmatric-obc",
+    "name": "Post Matric Scholarship to OBC Students",
+    "department": "OBC, SEBC, VJNT and SBC Welfare Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 11–12",
+      "HSC",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AB02E984835E89FEFDB316E301CE6A991F41C5D42B01A7D7E",
+    "source_locator": "Eligibility, items 1–9",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The page sets a ₹2.5 lakh inclusive annual parental-income limit and lists attendance, household and professional admission conditions.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AB02E984835E89FEFDB316E301CE6A991F41C5D42B01A7D7E",
+        "locator": "Eligibility, items 1–9"
+      },
+      {
+        "kind": "geography",
+        "text": "Applicants must be Maharashtra residents studying a government-approved post-matric course.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AB02E984835E89FEFDB316E301CE6A991F41C5D42B01A7D7E",
+        "locator": "Eligibility, items 3–4"
+      },
+      {
+        "kind": "compatibility",
+        "text": "The page describes scholarship payment stopping on acceptance of another scholarship or stipend.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AB02E984835E89FEFDB316E301CE6A991F41C5D42B01A7D7E",
+        "locator": "Eligibility, item 8"
+      },
+      {
+        "kind": "benefit",
+        "text": "The fee and maintenance components vary by course group, residence and institution.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AB02E984835E89FEFDB316E301CE6A991F41C5D42B01A7D7E",
+        "locator": "Benefits and item 5 under Eligibility"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Resolve differences between failure, progression and renewal wording before encoding."
+    ]
+  },
+  {
+    "id": "mh-shahu-ssc",
+    "name": "Rajarshri Chhatrapati Shahu Maharaj Merit Scholarship",
+    "department": "Social Justice and Special Assistance Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 11–12",
+      "HSC"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/SchemeData?SchemeId=4&str=F082036ACD839E206B2D3EA9141004DD28E46F9BDE4EB774",
+    "source_locator": "Eligibility",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "SC students in standards 11–12 need at least 75% in standard 10. The page lists no income limit.",
+        "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/SchemeData?SchemeId=4&str=F082036ACD839E206B2D3EA9141004DD28E46F9BDE4EB774",
+        "locator": "Eligibility"
+      },
+      {
+        "kind": "geography",
+        "text": "Applicants must be residents of Maharashtra.",
+        "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/SchemeData?SchemeId=4&str=F082036ACD839E206B2D3EA9141004DD28E46F9BDE4EB774",
+        "locator": "Eligibility, last bullet"
+      },
+      {
+        "kind": "benefit",
+        "text": "The published rate is ₹300 monthly for ten months in each of standards 11 and 12.",
+        "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/SchemeData?SchemeId=4&str=F082036ACD839E206B2D3EA9141004DD28E46F9BDE4EB774",
+        "locator": "Benefits"
+      },
+      {
+        "kind": "compatibility",
+        "text": "The scheme describes an additional award alongside GOI scholarship or freeship. Match precise records and disbursement rules during review.",
+        "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/SchemeData?SchemeId=4&str=F082036ACD839E206B2D3EA9141004DD28E46F9BDE4EB774",
+        "locator": "Benefits, second bullet"
+      },
+      {
+        "kind": "documents",
+        "text": "The list names caste evidence, a class 10 marksheet, transfer/leaving certificate and class 11 admission receipt.",
+        "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/SchemeData?SchemeId=4&str=F082036ACD839E206B2D3EA9141004DD28E46F9BDE4EB774",
+        "locator": "Documents Required"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Verify which GOI scholarship and freeship the concurrent-award provision means."
+    ]
+  },
+  {
+    "id": "mh-open-merit-junior",
+    "name": "Open Merit Scholarships in Junior College",
+    "department": "School Education and Sports Department",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Class 11–12",
+      "HSC"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AD2BE9F3A5300828BE4EFF8979CAC37F89BF462A7353CD060",
+    "source_locator": "Eligibility",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "Applicants in standards 11–12 need at least 60% in the first SSC attempt. Continuation requires satisfactory progress and at least 50% at the end of year one.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AD2BE9F3A5300828BE4EFF8979CAC37F89BF462A7353CD060",
+        "locator": "Eligibility"
+      },
+      {
+        "kind": "benefit",
+        "text": "The page lists ₹50 each month for ten months per eligible year.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AD2BE9F3A5300828BE4EFF8979CAC37F89BF462A7353CD060",
+        "locator": "Benefits"
+      },
+      {
+        "kind": "documents",
+        "text": "SSC marks are required, with the standard 11 marksheet for renewal.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AD2BE9F3A5300828BE4EFF8979CAC37F89BF462A7353CD060",
+        "locator": "Documents Required"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Current cohort, amounts and selection ranking need reviewer confirmation."
+    ]
+  },
+  {
+    "id": "mh-eklavya",
+    "name": "Eklavya Scholarship",
+    "department": "Directorate of Higher Education",
+    "jurisdiction": "Maharashtra",
+    "stage_tags": [
+      "Postgraduate"
+    ],
+    "academic_year": null,
+    "application_url": "https://mahadbt2.maharashtra.gov.in/",
+    "guideline_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1655B141877065672B6A562E1EC5891E6D5A884AC6702F5D",
+    "source_locator": "Eligibility, bullets 1–5",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The source sets graduation cut-offs of 60% in law, commerce or arts and 70% in science, alongside a ₹75,000 parental-income ceiling and employment restrictions.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1655B141877065672B6A562E1EC5891E6D5A884AC6702F5D",
+        "locator": "Eligibility, bullets 1–5"
+      },
+      {
+        "kind": "geography",
+        "text": "The source requires Maharashtra residence and excludes study outside Maharashtra.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1655B141877065672B6A562E1EC5891E6D5A884AC6702F5D",
+        "locator": "Eligibility, bullets 3 and 5"
+      },
+      {
+        "kind": "benefit",
+        "text": "The page identifies ₹5,000 for selected students; payment frequency needs confirmation.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1655B141877065672B6A562E1EC5891E6D5A884AC6702F5D",
+        "locator": "Benefits"
+      },
+      {
+        "kind": "documents",
+        "text": "Income, previous marks and domicile evidence are listed.",
+        "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A1655B141877065672B6A562E1EC5891E6D5A884AC6702F5D",
+        "locator": "Documents Required"
+      },
+      {
+        "kind": "application",
+        "text": "The portal notice directs 2026–27 fresh and renewal applicants to MahaDBT 2.0.",
+        "url": "https://mahadbt.maharashtra.gov.in/registrationlogin/registrationlogin",
+        "locator": "Notice, AY 2026–27 portal"
+      }
+    ],
+    "review_notes": [
+      "Check resolutions dated 7 February 1996 and 5 February 2004 against the current cycle."
+    ]
+  },
+  {
+    "id": "central-csss",
+    "name": "PM-USP Central Sector Scheme of Scholarship for College and University Students",
+    "department": "Department of Higher Education, Ministry of Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": "https://scholarships.gov.in/",
+    "guideline_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM_USP_CSSS_guidelines_updated.pdf",
+    "source_locator": "§4(i)–(v), eligibility",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "For fresh applicants, the board-and-stream percentile in class 12 must exceed the 80th percentile. Regular degree study, a recognised institution and an annual family-income ceiling of ₹4.5 lakh are specified.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM_USP_CSSS_guidelines_updated.pdf",
+        "locator": "§4(i)–(v), eligibility"
+      },
+      {
+        "kind": "compatibility",
+        "text": "The guideline excludes other scholarships, including state schemes and fee waivers or reimbursements.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM_USP_CSSS_guidelines_updated.pdf",
+        "locator": "§4(iv)"
+      },
+      {
+        "kind": "benefit",
+        "text": "Under the 2022–23 schedule the first three undergraduate years carry ₹12,000 per year. Postgraduate and specified later professional years have separate rates.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM_USP_CSSS_guidelines_updated.pdf",
+        "locator": "§7, rate and duration"
+      },
+      {
+        "kind": "period",
+        "text": "The note to §7 retains ₹10,000 annually for the first three undergraduate years for the 2021–22 award year, including later payment.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM_USP_CSSS_guidelines_updated.pdf",
+        "locator": "§7, note on 2021–22"
+      },
+      {
+        "kind": "documents",
+        "text": "Fresh applicants must furnish income evidence. Renewals are subject to progress, attendance and conduct checks.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM_USP_CSSS_guidelines_updated.pdf",
+        "locator": "§4(v) and (viii)"
+      },
+      {
+        "kind": "application",
+        "text": "NSP lists the scholarship for academic year 2026–27. The scheme guidelines direct applicants to NSP.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "AY 2026–27, PM-USP CSSS scheme entry"
+      }
+    ],
+    "review_notes": [
+      "Review percentile evidence independently of marks. Verify fresh and renewal windows separately and check amendments after the 2022–23 guidelines."
+    ]
+  },
+  {
+    "id": "central-nmmss",
+    "name": "National Means-cum-Merit Scholarship Scheme",
+    "department": "Department of School Education and Literacy, Ministry of Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Class 6–8",
+      "Class 9–10",
+      "SSC",
+      "Class 11–12",
+      "HSC"
+    ],
+    "academic_year": "2025-26",
+    "application_url": "https://scholarships.gov.in/",
+    "guideline_url": "https://dsel.education.gov.in/sites/default/files/update/PIB2167076.pdf",
+    "source_locator": "2025–26 ministry release, paragraphs covering selection and eligibility",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The state selection examination precedes a fresh award in standard 9. The cited cycle describes government, aided or local-body school enrolment, parental income up to ₹3.5 lakh and a prior marks requirement with SC/ST relaxation.",
+        "url": "https://dsel.education.gov.in/sites/default/files/update/PIB2167076.pdf",
+        "locator": "2025–26 ministry release, paragraphs covering selection and eligibility"
+      },
+      {
+        "kind": "benefit",
+        "text": "The ministry describes ₹12,000 annually for selected pupils, with continuation through standard 12 subject to renewal.",
+        "url": "https://dsel.education.gov.in/sites/default/files/update/PIB2167076.pdf",
+        "locator": "2025–26 ministry release, scheme overview and renewal"
+      },
+      {
+        "kind": "application",
+        "text": "Selected students apply on NSP.",
+        "url": "https://dsel.education.gov.in/sites/default/files/update/PIB2167076.pdf",
+        "locator": "2025–26 ministry release, opening paragraph"
+      }
+    ],
+    "review_notes": [
+      "Class 8 is a selection stage. Verify the 2026–27 continuation orders, selection test and state-specific application instructions."
+    ]
+  },
+  {
+    "id": "central-pmusp-jkl",
+    "name": "PM-USP Special Scholarship Scheme for the Students of Jammu & Kashmir and Ladakh",
+    "department": "Department of Higher Education, Ministry of Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate"
+    ],
+    "academic_year": "2025-26",
+    "application_url": null,
+    "guideline_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM-USP-Guidelines.pdf",
+    "source_locator": "§2, objective",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "geography",
+        "text": "The 2025–26 document concerns students from the two named union territories who pursue specified study outside them.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM-USP-Guidelines.pdf",
+        "locator": "§2, objective"
+      },
+      {
+        "kind": "eligibility",
+        "text": "Class 12 or equivalent, the permitted institutions and AICTE counselling route are described, with separate medical provisions.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM-USP-Guidelines.pdf",
+        "locator": "§2, objective and §6, eligibility"
+      },
+      {
+        "kind": "benefit",
+        "text": "Annual academic-fee ceilings are ₹30,000 for general degrees, ₹1.25 lakh for the listed professional stream and ₹3 lakh for medical courses. Eligible fees determine reimbursement.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM-USP-Guidelines.pdf",
+        "locator": "§4 table and §5(i)"
+      },
+      {
+        "kind": "period",
+        "text": "Maintenance is capped at ₹1 lakh per year in ten instalments. Fresh recipients in the cited cycle are paid from joining.",
+        "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM-USP-Guidelines.pdf",
+        "locator": "§4, note beneath rate table"
+      }
+    ],
+    "review_notes": [
+      "The financial source is for 2025–26. Check the AICTE process and fresh versus renewal application route for the intended cohort."
+    ]
+  },
+  {
+    "id": "aicte-pragati-diploma",
+    "name": "AICTE Pragati Scholarship Scheme for Girl Students (Diploma)",
+    "department": "All India Council for Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Diploma"
+    ],
+    "academic_year": "2026-27",
+    "application_url": "https://scholarships.gov.in/",
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+    "source_locator": "§2, admission and personal criteria",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The guideline specifies first-year entry or second-year lateral entry at an AICTE-approved institution, with annual family income up to ₹8 lakh. Up to two girls in a family can qualify.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+        "locator": "§2, admission and personal criteria"
+      },
+      {
+        "kind": "benefit",
+        "text": "A ₹50,000 annual lump sum covers eligible study expenses for up to 3 years after first-year entry or 2 years after lateral entry.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+        "locator": "§4, amount and duration"
+      },
+      {
+        "kind": "documents",
+        "text": "State or union-territory income evidence is required. The renewal provisions specify academic progression evidence.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+        "locator": "§2, income certificate and §7, renewals"
+      },
+      {
+        "kind": "application",
+        "text": "The 2026–27 NSP scheme list links this specification for this particular programme.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "AY 2026–27 list, Pragati Scholarship Scheme for Girl Students (Diploma)"
+      },
+      {
+        "kind": "period",
+        "text": "NSP links a guideline titled 2020–21. Later cycle-specific notices must be reconciled before encoding financial rules.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2011_G.pdf",
+        "locator": "Cover, July 2020; linked by NSP under Specifications"
+      }
+    ],
+    "review_notes": [
+      "Confirm current amendments, overlap restrictions and selection conditions in the complete specification. Avoid allocating the same lump sum to several expense lines."
+    ]
+  },
+  {
+    "id": "aicte-pragati-degree",
+    "name": "AICTE Pragati Scholarship Scheme for Girl Students (Degree)",
+    "department": "All India Council for Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate"
+    ],
+    "academic_year": "2026-27",
+    "application_url": "https://scholarships.gov.in/",
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+    "source_locator": "§2, admission and personal criteria",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The guideline specifies first-year entry or second-year lateral entry at an AICTE-approved institution, with annual family income up to ₹8 lakh. Up to two girls in a family can qualify.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+        "locator": "§2, admission and personal criteria"
+      },
+      {
+        "kind": "benefit",
+        "text": "A ₹50,000 annual lump sum covers eligible study expenses for up to 4 years after first-year entry or 3 years after lateral entry.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+        "locator": "§4, amount and duration"
+      },
+      {
+        "kind": "documents",
+        "text": "State or union-territory income evidence is required. The renewal provisions specify academic progression evidence.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+        "locator": "§2, income certificate and §7, renewals"
+      },
+      {
+        "kind": "application",
+        "text": "The 2026–27 NSP scheme list links this specification for this particular programme.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "AY 2026–27 list, Pragati Scholarship Scheme for Girl Students (Degree)"
+      },
+      {
+        "kind": "period",
+        "text": "NSP links a guideline titled 2020–21. Later cycle-specific notices must be reconciled before encoding financial rules.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+        "locator": "Cover, July 2020; linked by NSP under Specifications"
+      }
+    ],
+    "review_notes": [
+      "Confirm current amendments, overlap restrictions and selection conditions in the complete specification. Avoid allocating the same lump sum to several expense lines."
+    ]
+  },
+  {
+    "id": "aicte-saksham-diploma",
+    "name": "AICTE Saksham Scholarship Scheme for Specially-Abled Students (Diploma)",
+    "department": "All India Council for Technical Education",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Diploma"
+    ],
+    "academic_year": "2026-27",
+    "application_url": "https://scholarships.gov.in/",
+    "guideline_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+    "source_locator": "§2, admission and personal criteria",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The guideline specifies first-year entry or second-year lateral entry at an AICTE-approved institution, with annual family income up to ₹8 lakh. It requires assessed disability of at least 40%.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+        "locator": "§2, admission and personal criteria"
+      },
+      {
+        "kind": "benefit",
+        "text": "A ₹50,000 annual lump sum covers eligible study expenses for up to 3 years after first-year entry or 2 years after lateral entry.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+        "locator": "§4, amount and duration"
+      },
+      {
+        "kind": "documents",
+        "text": "State or union-territory income evidence is required. The renewal provisions specify academic progression evidence.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+        "locator": "§2, income certificate and §7, renewals"
+      },
+      {
+        "kind": "application",
+        "text": "The 2026–27 NSP scheme list links this specification for this particular programme.",
+        "url": "https://scholarships.gov.in/All-Scholarships.action",
+        "locator": "AY 2026–27 list, Saksham Scholarship Scheme for Specially-Abled Students (Diploma)"
+      },
+      {
+        "kind": "period",
+        "text": "NSP links a guideline titled 2020–21. Later cycle-specific notices must be reconciled before encoding financial rules.",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2013_G.pdf",
+        "locator": "Cover, July 2020; linked by NSP under Specifications"
+      }
+    ],
+    "review_notes": [
+      "Confirm current amendments, overlap restrictions and selection conditions in the complete specification. Avoid allocating the same lump sum to several expense lines."
+    ]
+  },
+  {
+    "id": "ugc-national-pg",
+    "name": "National Scholarship for Post Graduate Studies",
+    "department": "University Grants Commission",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Postgraduate"
+    ],
+    "academic_year": null,
+    "application_url": "https://scholarships.gov.in/",
+    "guideline_url": "https://www.ugc.gov.in/Scholarships/stu_Scholarship6",
+    "source_locator": "Eligibility",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "UGC describes full-time, regular first-year postgraduate study at an eligible institution, with an age limit of 30. Integrated courses are covered only in their PG component.",
+        "url": "https://www.ugc.gov.in/Scholarships/stu_Scholarship6",
+        "locator": "Eligibility"
+      },
+      {
+        "kind": "benefit",
+        "text": "UGC lists ₹1.5 lakh per year and a two-year tenure.",
+        "url": "https://www.ugc.gov.in/Scholarships/stu_Scholarship6",
+        "locator": "Financial Assistance and Tenure"
+      },
+      {
+        "kind": "application",
+        "text": "The UGC page directs students to NSP.",
+        "url": "https://www.ugc.gov.in/Scholarships/stu_Scholarship6",
+        "locator": "Remark"
+      }
+    ],
+    "review_notes": [
+      "Verify the precise age cut-off date, recognised degree list, merit selection and latest cohort."
+    ]
+  },
+  {
+    "id": "ugc-single-girl-phd",
+    "name": "Savitribai Jyotirao Phule Fellowship for Single Girl Child",
+    "department": "University Grants Commission",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Doctoral / research"
+    ],
+    "academic_year": null,
+    "application_url": null,
+    "guideline_url": "https://www.ugc.gov.in/pdfnews/4098526_SJSGC.pdf",
+    "source_locator": "§§2 and 4",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "Single-girl-child applicants must be registered for full-time doctoral research at a recognised institution. The guideline defines twin, family-composition and age conditions.",
+        "url": "https://www.ugc.gov.in/pdfnews/4098526_SJSGC.pdf",
+        "locator": "§§2 and 4"
+      },
+      {
+        "kind": "documents",
+        "text": "The guideline specifies a parent or guardian affidavit establishing single-girl-child status.",
+        "url": "https://www.ugc.gov.in/pdfnews/4098526_SJSGC.pdf",
+        "locator": "§2, affidavit and Annexure I"
+      },
+      {
+        "kind": "benefit",
+        "text": "UGC’s scheme summary lists ₹37,000 monthly at JRF level and ₹42,000 at SRF level. The guideline PDF states earlier rates.",
+        "url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship3/stu_Fellowship3",
+        "locator": "Financial Assistance, Fellowship"
+      },
+      {
+        "kind": "period",
+        "text": "Funding ends at thesis submission or the five-year limit, whichever comes first.",
+        "url": "https://www.ugc.gov.in/pdfnews/4098526_SJSGC.pdf",
+        "locator": "§7, tenure"
+      }
+    ],
+    "review_notes": [
+      "Reconcile the JRF/SRF rate amendment and its effective date before calculating payments. Confirm current call and application route."
+    ]
+  },
+  {
+    "id": "ugc-jrf",
+    "name": "Junior Research Fellowship in Science, Humanities and Social Sciences",
+    "department": "University Grants Commission",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Doctoral / research"
+    ],
+    "academic_year": null,
+    "application_url": null,
+    "guideline_url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship1",
+    "source_locator": "Eligibility",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The UGC summary identifies candidates qualifying through NET-JRF or the UGC–CSIR test and sets a registration time limit.",
+        "url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship1",
+        "locator": "Eligibility"
+      },
+      {
+        "kind": "benefit",
+        "text": "The scheme page lists ₹37,000 monthly for the initial two JRF years, followed by the applicable ₹42,000 SRF rate. Contingency amounts depend on discipline.",
+        "url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship1",
+        "locator": "Financial Assistance"
+      },
+      {
+        "kind": "period",
+        "text": "The published maximum is five years, ending sooner on thesis submission.",
+        "url": "https://www.ugc.gov.in/Fellowship/stu_Fellowship1",
+        "locator": "Tenure"
+      }
+    ],
+    "review_notes": [
+      "Verify award-letter validity, progression review and effective rate notification. Exam registration and receiving an award are distinct steps."
+    ]
+  },
+  {
+    "id": "central-pmss-police",
+    "name": "Prime Minister’s Scholarship Scheme for the Wards of States/UTs Police Personnel",
+    "department": "Ministry of Home Affairs",
+    "jurisdiction": "Central",
+    "stage_tags": [
+      "Undergraduate"
+    ],
+    "academic_year": "2019-20",
+    "application_url": null,
+    "guideline_url": "https://www.mha.gov.in/sites/default/files/2023-01/PMSSrevisedguidelines_23112020%5B1%5D%5B1%5D_0.pdf",
+    "source_locator": "Order 27011/48/2019-R&W, paragraph 2",
+    "retrieved_on": "2026-11-30",
+    "review_status": "awaiting_human_review",
+    "deadline_status": "unknown",
+    "facts": [
+      {
+        "kind": "eligibility",
+        "text": "The 2019 order extended the scheme to dependent children of state police personnel killed in terror or Naxal attacks.",
+        "url": "https://www.mha.gov.in/sites/default/files/2023-01/PMSSrevisedguidelines_23112020%5B1%5D%5B1%5D_0.pdf",
+        "locator": "Order 27011/48/2019-R&W, paragraph 2"
+      },
+      {
+        "kind": "benefit",
+        "text": "The order records enhanced monthly rates of ₹3,000 for girls and ₹2,500 for boys.",
+        "url": "https://www.mha.gov.in/sites/default/files/2023-01/PMSSrevisedguidelines_23112020%5B1%5D%5B1%5D_0.pdf",
+        "locator": "Order 27011/48/2019-R&W, enhancement paragraph"
+      },
+      {
+        "kind": "period",
+        "text": "The extension takes effect in academic year 2019–20.",
+        "url": "https://www.mha.gov.in/sites/default/files/2023-01/PMSSrevisedguidelines_23112020%5B1%5D%5B1%5D_0.pdf",
+        "locator": "Order 27011/48/2019-R&W, paragraph 2"
+      }
+    ],
+    "review_notes": [
+      "This is a historical order. Check subsequent awards, professional course list and active application route for the intended year. myScheme also indexes this programme."
+    ]
+  }
+]

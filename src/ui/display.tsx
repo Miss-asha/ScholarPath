@@ -7,6 +7,7 @@ export const states = {
   insufficient_information: 'Insufficient information',
 } satisfies Record<Evaluation['state'], string>
 export const fieldNames: Record<keyof Profile, string> = {
+  application_kind:'Application route', board_percentile:'Board and stream percentile', entry_marks:'Qualifying examination marks', attendance_percent:'Attendance',
   stage: 'Academic stage', family_income: 'Annual family income', marks_percent: 'Academic marks',
   domicile: 'State of domicile', category: 'Category', course_type: 'Course type', institution_type: 'Institution type', disability: 'Disability status',
 }

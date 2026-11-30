@@ -1,0 +1,344 @@
+{
+  "_review_instructions": "Research draft. Verify applicability, effective dates, rate selection, deadlines and independent cases before constructing a production record.",
+  "id": "nsp-central-sector",
+  "name": "PM-USP Central Sector Scheme of Scholarships for College and University Students (CSSS)",
+  "department": "Department of Higher Education, Ministry of Education",
+  "jurisdiction": "Central",
+  "fixture": false,
+  "stage_tags": [
+    "Undergraduate",
+    "Postgraduate"
+  ],
+  "academic_year": "2026-27",
+  "verified_on": null,
+  "verified_by": null,
+  "reviewed_by": null,
+  "source": {
+    "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+    "locator": "CSSS Guidelines (February 2024 updated), Eligibility Conditions and Scholarship Amount",
+    "retrieved_on": "2026-11-30"
+  },
+  "source_urls": {
+    "guideline": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+    "apply": "https://scholarships.gov.in/"
+  },
+  "deadline": {
+    "status": "unknown",
+    "as_of": "2026-11-30",
+    "source": null
+  },
+  "rule_versions": [
+    {
+      "id": "guidelines-2024",
+      "status": "in_force",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+        "locator": "CSSS Guidelines February 2024, §3 Eligibility Conditions",
+        "retrieved_on": "2026-11-30"
+      },
+      "predicates": [
+        {
+          "id": "stage",
+          "attr": "stage",
+          "op": "in",
+          "value": [
+            "Undergraduate",
+            "Postgraduate"
+          ],
+          "label": "Academic stage eligible for award",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§3(i): studying in first year of a degree or post-graduate course at a recognised institution",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "income",
+          "attr": "family_income",
+          "op": "<=",
+          "value": 450000,
+          "label": "Annual parental income from all sources (ceiling ₹4.5 lakh)",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§3(ii): annual parental income from all sources should not exceed Rs. 4.5 lakh",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "fresh",
+          "attr": "application_kind",
+          "op": "==",
+          "value": "Fresh",
+          "label": "Fresh application",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§4",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "renewal",
+          "attr": "application_kind",
+          "op": "==",
+          "value": "Renewal",
+          "label": "Renewal application",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§4",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "percentile",
+          "attr": "board_percentile",
+          "op": ">",
+          "value": 80,
+          "label": "Class XII board and stream percentile",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§4(i)",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "renewal-marks",
+          "attr": "marks_percent",
+          "op": ">=",
+          "value": 50,
+          "label": "Renewal examination marks",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§4(viii)",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "id": "attendance",
+          "attr": "attendance_percent",
+          "op": ">=",
+          "value": 75,
+          "label": "Renewal attendance",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§4(viii)",
+            "retrieved_on": "2026-11-30"
+          }
+        }
+      ],
+      "requires_external": [
+        {
+          "label": "The student must have scored above the 80th percentile of successful candidates in the relevant stream of their State Board Class 12 examination. The 80th percentile cut-off varies by board, year and stream and is not derivable from the marks percentage alone. Board-specific percentile data is required for a definitive determination.",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§3(iii): scored above the 80th percentile of successful candidates in the relevant stream from the respective State Board in Class 12",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "Fresh applications are open only to students in the first year of a regular (not correspondence or distance-learning) degree course at a recognised institution, including government-aided and recognised private institutions. Correspondence and distance education are excluded.",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§3(i): first year of a regular course; not studying through correspondence or distance mode",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "Students who took a drop year after Class 12 before entering college are excluded from fresh applications. The exact definition of 'drop year' and any grace provisions must be verified in the FAQ (Q.19 of FAQ_DOHE_CSSS.pdf).",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf",
+            "locator": "FAQ Q.19: eligibility of students who took a gap/drop year after Class 12",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "Renewal applicants must have passed their annual examination with at least 50% marks and have at least 75% attendance. Failure to meet either condition in the previous year disqualifies renewal.",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "§5 Renewal Conditions: minimum 50% marks and 75% attendance",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "Confirm the applicant receives no other scholarship or fee reimbursement.",
+          "source": {
+            "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+            "locator": "Section 4(iv)",
+            "retrieved_on": "2026-11-30"
+          }
+        },
+        {
+          "label": "One Time Registration (OTR) on NSP is mandatory. The OTR is a 14-digit number linked to Aadhaar or Aadhaar Enrolment ID and is required throughout the academic career.",
+          "source": {
+            "url": "https://scholarships.gov.in/Students",
+            "locator": "NSP Students page: OTR registration requirement",
+            "retrieved_on": "2026-11-30"
+          }
+        }
+      ],
+      "logic": {
+        "all": [
+          "stage",
+          {
+            "any": [
+              {
+                "all": [
+                  "fresh",
+                  "income",
+                  "percentile"
+                ]
+              },
+              {
+                "all": [
+                  "renewal",
+                  "renewal-marks",
+                  "attendance"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "benefits": [
+    {
+      "component": "Annual scholarship — undergraduate years 1 to 3",
+      "cost_line": "maintenance",
+      "amount": 12000,
+      "cap": null,
+      "period": "academic_year",
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+        "locator": "§4: Rs. 12,000 per annum for undergraduate years 1 to 3 (general degree courses)",
+        "retrieved_on": "2026-11-30"
+      },
+      "alternative_group": "applicable-rate"
+    },
+    {
+      "component": "Annual scholarship — undergraduate year 4 and above, professional/technical courses, and postgraduate",
+      "cost_line": "maintenance",
+      "amount": 20000,
+      "cap": null,
+      "period": "academic_year",
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+        "locator": "§4: Rs. 20,000 per annum for year 4 and above, professional/technical/postgraduate courses",
+        "retrieved_on": "2026-11-30"
+      },
+      "alternative_group": "applicable-rate"
+    }
+  ],
+  "_benefit_note": "These two rates are ALTERNATIVES, not cumulative. The applicable rate depends on the course year and type. The funding engine must not sum both. The human verifier must confirm the exact year-band boundary and whether B.Tech/BE year 4 receives ₹20,000 from this record.",
+  "documents": [
+    {
+      "name": "Class 12 / 10+2 marksheet",
+      "reason": "Required to support the board percentile determination. The verifying institute confirms the percentile eligibility; the marksheet is the primary evidence.",
+      "preparation": "Collect the original marksheet from your school or board. The NSP portal requires a scanned copy. Ensure the board, stream and year are legible.",
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf",
+        "locator": "FAQ Q.19 and Documents section: Class 12 marksheet",
+        "retrieved_on": "2026-11-30"
+      }
+    },
+    {
+      "name": "Income certificate from a competent authority",
+      "reason": "Required to confirm annual parental income does not exceed ₹4.5 lakh.",
+      "preparation": "Obtain a certificate from a gazetted officer or the revenue department. The NSP portal specifies the acceptable issuing authority. The certificate must state total annual income from all sources.",
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+        "locator": "§3(ii) and Documents required: income certificate",
+        "retrieved_on": "2026-11-30"
+      }
+    },
+    {
+      "name": "Aadhaar-linked bank account passbook or statement",
+      "reason": "Direct Benefit Transfer requires an Aadhaar-seeded account in the student's name.",
+      "preparation": "Open or use an existing account in the student's own name. Ensure Aadhaar seeding is active at the bank. The NSP OTR process links the Aadhaar to the bank account.",
+      "source": {
+        "url": "https://scholarships.gov.in/Students",
+        "locator": "OTR and DBT requirements on NSP Students page",
+        "retrieved_on": "2026-11-30"
+      }
+    },
+    {
+      "name": "Institution enrolment or bonafide certificate",
+      "reason": "Confirms enrolment in a regular (non-distance) degree programme at a recognised institution.",
+      "preparation": "Obtain from the head of institution after admission. The certificate must state the course name, institution name and year of enrolment. Distance or correspondence courses do not qualify.",
+      "source": {
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+        "locator": "§3(i): regular course at a recognised institution, documents section",
+        "retrieved_on": "2026-11-30"
+      }
+    },
+    {
+      "name": "NSP One Time Registration (OTR) number",
+      "reason": "OTR is mandatory for all NSP applications from AY 2024-25 onwards.",
+      "preparation": "Register at scholarships.gov.in using your Aadhaar or Aadhaar Enrolment ID. The OTR number is valid for your entire academic career.",
+      "source": {
+        "url": "https://scholarships.gov.in/Students",
+        "locator": "NSP Students page: OTR registration requirement",
+        "retrieved_on": "2026-11-30"
+      }
+    }
+  ],
+  "conflicts": [],
+  "test_cases": [
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "family_income": 300000,
+        "application_kind": "Fresh",
+        "board_percentile": 81
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "conditional",
+      "why": "Stage and income within ₹4.5L pass; the board 80th-percentile condition, fresh/renewal status, institution mode, and OTR requirement are unverifiable from the student profile alone."
+    },
+    {
+      "profile": {
+        "stage": "Undergraduate",
+        "family_income": 450001,
+        "application_kind": "Fresh"
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "ineligible",
+      "why": "Annual parental income of ₹4,50,001 exceeds the ₹4.5 lakh ceiling from §3(ii)."
+    },
+    {
+      "profile": {
+        "stage": "Diploma",
+        "family_income": 300000
+      },
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "ineligible",
+      "why": "Diploma is not an award-eligible stage for CSSS; the scheme covers degree-level and postgraduate courses only."
+    },
+    {
+      "profile": {},
+      "scenario": "in_force",
+      "as_of": "2026-11-30",
+      "expected_state": "insufficient_information",
+      "why": "Without stage and income, the evaluation cannot proceed."
+    }
+  ],
+  "_compatibility": {
+    "application": "NSP AY 2026–27 permits one merit application and multiple eligible welfare applications.",
+    "award": "Other scholarships and fee reimbursement excluded.",
+    "disbursement": "Cross-scheme aggregation unavailable.",
+    "url": "https://scholarships.gov.in/Students"
+  },
+  "_renewal_dates": {
+    "student": "2026-10-31",
+    "institute": "2026-11-15",
+    "level_two": "2026-11-30",
+    "fresh": null,
+    "source": "https://scholarships.gov.in/Students",
+    "locator": "Announcements, CSSS renewal"
+  },
+  "_rate_basis": "Guidelines section 7, page 3. Undergraduate years 1–3 INR 12000. Postgraduate rate INR 20000. For qualifying five-year professional/integrated courses years 4–5 INR 20000. BTech/BEng fourth year INR 20000, ending at graduation."
+}
