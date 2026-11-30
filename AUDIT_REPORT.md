@@ -1,9 +1,0 @@
-# Release audit · 30 November 2026
-
-- Replayed the two saved NSP pages. The listing contains 31 card structures. The Students page provides application notices. Fifteen distinct non-card headings in the original HTML came from page metadata and commented department labels. An ID derived from both authority and full title preserves long academic variants.
-- Manually cross-referenced eight listing identities with the 23 researched candidates. Reviewed drafts and fixture records remain isolated from the generated approved pack.
-- Confirmed the RPF and NSP guideline PDFs were readable. The education.gov.in CSSS mirror returned 404. Renewal announcements distinguish the student deadline from institutional and L2 checks. Human verification is outstanding for actual effective dates and amendments.
-- The financial engine excludes unresolved alternative groups and monthly payments without documented durations. Application compatibility alone contributes no funding evidence. New scoped relationships distinguish award and disbursement. Legacy receiving-compatibility edges continue to work.
-- Searched repository sources for common AWS key, private key and GitHub token signatures. No matches appeared. The saved HTML contained no populated hidden form inputs. The V1 ZIP is already tracked at HEAD. The release did not change it or add any recordings. A pattern scan cannot certify arbitrary files free of secrets.
-- The production handler requires structured JSON, limits body size, validates the profile and returns no-store responses. Lambda has log-stream write permissions scoped to its configured group, seven-day retention and no profile logging. API Gateway limits CORS to the supplied HTTPS origin with burst/rate throttles of 20/10.
-- Local browser and adapter tests cannot establish live API permissions, CloudWatch behaviour or hosted CORS. Those checks require an approved deployment.
